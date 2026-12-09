@@ -1,0 +1,52 @@
+command_id: 6F1.630.22DB57|e=30,fc=1
+test_cases:
+- expected_values:
+    2SERIES_B_MODE: 0
+  response: |-
+    630F1100A62DB570000
+    630F1210028000703FF
+- expected_values:
+    2SERIES_B_MODE: 1
+  response: |-
+    630F1100A62DB570000
+    630F121003CFFF303FF
+- expected_values:
+    2SERIES_B_MODE: 0
+  response: |-
+    630F1100A62DB570000
+    630F1210078000003FF
+- expected_values:
+    2SERIES_B_MODE: 0
+  response: |-
+    630F1100A62DB570000
+    630F1210276000003FF
+- expected_values:
+    2SERIES_B_MODE: 1
+  response: |-
+    630F1100A62DB570000
+    630F121371EFFFA03FF
+- expected_values:
+    2SERIES_B_MODE: 0
+  response: |-
+    630F1100A62DB57FFFF
+    630F121E94E002603FF
+- expected_values:
+    2SERIES_B_MODE: 1
+  response: |-
+    630F1100A62DB57FFFF
+    630F121FBBEFFF503FF
+- expected_values:
+    2SERIES_B_MODE: 0
+  response: |-
+    630F1100A62DB57FFFF
+    630F121FC22000003FF
+- expected_values:
+    2SERIES_B_MODE: 0
+  response: |-
+    630F1100A62DB57FFFF
+    630F121FD6C001703FF
+- expected_values:
+    2SERIES_B_MODE: 1
+  response: |-
+    630F1100A62DB57FFFF
+    630F121FE84FFFE03FF
