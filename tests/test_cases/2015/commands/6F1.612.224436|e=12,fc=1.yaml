@@ -4,5 +4,8 @@ test_cases:
     2SERIES_4436: 1067
   response: 612F105624436042B
 - expected_values:
+    2SERIES_4436: 4221
+  response: 612F105624436107D
+- expected_values:
     2SERIES_4436: 5472
   response: 612F1056244361560

@@ -4,5 +4,8 @@ test_cases:
     2SERIES_LAMBDA_SETPOINT: 1
   response: 612F1056258161000
 - expected_values:
+    2SERIES_LAMBDA_SETPOINT: 1.00146
+  response: 612F1056258161006
+- expected_values:
     2SERIES_LAMBDA_SETPOINT: 1.13696
   response: 612F1056258161231

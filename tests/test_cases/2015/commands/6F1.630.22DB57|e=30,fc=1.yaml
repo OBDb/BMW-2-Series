@@ -16,15 +16,15 @@ test_cases:
     630F1100A62DB570000
     630F1210078000003FF
 - expected_values:
-    2SERIES_B_MODE: 0
-  response: |-
-    630F1100A62DB570000
-    630F1210276000003FF
-- expected_values:
     2SERIES_B_MODE: 1
   response: |-
     630F1100A62DB570000
     630F121371EFFFA03FF
+- expected_values:
+    2SERIES_B_MODE: 1
+  response: |-
+    630F1100A62DB570000
+    630F1216090FF8403FF
 - expected_values:
     2SERIES_B_MODE: 0
   response: |-
@@ -35,16 +35,6 @@ test_cases:
   response: |-
     630F1100A62DB57FFFF
     630F121FBBEFFF503FF
-- expected_values:
-    2SERIES_B_MODE: 0
-  response: |-
-    630F1100A62DB57FFFF
-    630F121FC22000003FF
-- expected_values:
-    2SERIES_B_MODE: 0
-  response: |-
-    630F1100A62DB57FFFF
-    630F121FD6C001703FF
 - expected_values:
     2SERIES_B_MODE: 1
   response: |-
