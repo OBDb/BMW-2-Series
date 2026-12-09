@@ -1,0 +1,5 @@
+command_id: 6F1.612.225853|e=12,fc=1
+test_cases:
+- expected_values:
+    2SERIES_IBS_VOLTAGE: 13.274
+  response: 612F10562585333DA
