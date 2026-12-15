@@ -1,11 +1,11 @@
 command_id: 6F1.612.224436|e=12,fc=1
 test_cases:
 - expected_values:
-    2SERIES_4436: 1067
+    2SERIES_4436: 106.7
   response: 612F105624436042B
 - expected_values:
-    2SERIES_4436: 4221
+    2SERIES_4436: 422.1
   response: 612F105624436107D
 - expected_values:
-    2SERIES_4436: 5472
+    2SERIES_4436: 547.2
   response: 612F1056244361560
