@@ -4,5 +4,8 @@ test_cases:
     2SERIES_OXYGEN_STORAGE_CAP: 27.1
   response: 612F1056258AD010F
 - expected_values:
+    2SERIES_OXYGEN_STORAGE_CAP: 60.5
+  response: 612F1056258AD025D
+- expected_values:
     2SERIES_OXYGEN_STORAGE_CAP: 75
   response: 612F1056258AD02EE
