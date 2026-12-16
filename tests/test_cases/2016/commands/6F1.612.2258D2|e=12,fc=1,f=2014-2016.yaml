@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_AIR_DAMPER_TGT_POS_DEGREES_12: 0
   response: 612F1046258D200
+- expected_values:
+    2SERIES_AIR_DAMPER_TGT_POS_DEGREES_12: 5.01961
+  response: 612F1046258D20A

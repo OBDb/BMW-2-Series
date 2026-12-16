@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_THROTTLE_VLV_ANG: 0
   response: 612F1056246000000
+- expected_values:
+    2SERIES_THROTTLE_VLV_ANG: 5.59082
+  response: 612F10562460000E5

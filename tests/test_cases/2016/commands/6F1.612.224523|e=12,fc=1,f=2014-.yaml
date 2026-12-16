@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_HOMOGENEOUS_FUEL_TGT_1: 0
   response: 612F1056245230000
+- expected_values:
+    2SERIES_HOMOGENEOUS_FUEL_TGT_1: 6.78125
+  response: 612F1056245230140
