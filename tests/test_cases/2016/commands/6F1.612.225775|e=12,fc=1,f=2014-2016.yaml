@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_ALTITUDE_CORR_FACTOR: 0
   response: 612F1056257750000
+- expected_values:
+    2SERIES_ALTITUDE_CORR_FACTOR: 90.4
+  response: 612F1056257750388

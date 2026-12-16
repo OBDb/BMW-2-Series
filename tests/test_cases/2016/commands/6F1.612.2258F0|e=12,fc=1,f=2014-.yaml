@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_UNFILTERED_RAIL_P_ACT: 8.7
   response: 612F1056258F006CC
+- expected_values:
+    2SERIES_UNFILTERED_RAIL_P_ACT: 126.075
+  response: 612F1056258F0627F

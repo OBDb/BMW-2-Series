@@ -1,6 +1,9 @@
 command_id: 6F1.612.225852|e=12,fc=1,f=2014-
 test_cases:
 - expected_values:
+    2SERIES_BAT_POWER_BATSENS: -9.18
+  response: 612F1056258522545
+- expected_values:
     2SERIES_BAT_POWER_BATSENS: 5.12
   response: 612F1056258522810
 - expected_values:

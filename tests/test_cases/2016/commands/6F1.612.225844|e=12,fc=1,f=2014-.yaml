@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     2SERIES_GEN_1_CHIP_T: 26
   response: 612F1056258440104
+- expected_values:
+    2SERIES_GEN_1_CHIP_T: 38
+  response: 612F105625844017C

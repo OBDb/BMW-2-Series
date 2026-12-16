@@ -5,3 +5,8 @@ test_cases:
   response: |-
     612F11007624AB402DA
     612F121E562FFFFFFFF
+- expected_values:
+    2SERIES_OP_HOURS_CNT: 4790005.6
+  response: |-
+    612F11007624AB402DA
+    612F121E598FFFFFFFF

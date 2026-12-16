@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     2SERIES_EXH_CAM_POS: 0
   response: 612F1056245070000
+- expected_values:
+    2SERIES_EXH_CAM_POS: 90.6
+  response: 612F105624507038A
+- expected_values:
+    2SERIES_EXH_CAM_POS: 633.1
+  response: 612F10562450718BB

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_MACHINE_OUTPUT: 0
   response: 612F10562578D0000
+- expected_values:
+    2SERIES_MACHINE_OUTPUT: 43.25
+  response: 612F10562578D015A

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_TRANS_OIL_T_80_109: 0
   response: 612F105624AF60000
+- expected_values:
+    2SERIES_TRANS_OIL_T_80_109: 6.38733
+  response: 612F105624AF6105A

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_ENG_STOP_POS: 510.00732
   response: 612F10562592E5AAB
+- expected_values:
+    2SERIES_ENG_STOP_POS: 600.00732
+  response: 612F10562592E6AAB
