@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     2SERIES_V_BEHIND_VVT_MOTOR: 12.6
   response: 612F1046258CD7E
+- expected_values:
+    2SERIES_V_BEHIND_VVT_MOTOR: 12.9
+  response: 612F1046258CD81
+- expected_values:
+    2SERIES_V_BEHIND_VVT_MOTOR: 13.1
+  response: 612F1046258CD83

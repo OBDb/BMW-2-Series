@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     2SERIES_REL_TQ_MIS_DETECTION: 0
   response: 612F10462583800
+- expected_values:
+    2SERIES_REL_TQ_MIS_DETECTION: 3.90625
+  response: 612F1046258380A
+- expected_values:
+    2SERIES_REL_TQ_MIS_DETECTION: 4.6875
+  response: 612F1046258380C

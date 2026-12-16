@@ -4,5 +4,14 @@ test_cases:
     2SERIES_UNEVEN_RUNNING_CYL_6: 0
   response: 612F105624A350000
 - expected_values:
+    2SERIES_UNEVEN_RUNNING_CYL_6: 2.72269
+  response: 612F105624A3501AF
+- expected_values:
+    2SERIES_UNEVEN_RUNNING_CYL_6: 5.47696
+  response: 612F105624A350363
+- expected_values:
     2SERIES_UNEVEN_RUNNING_CYL_6: 5.90652
   response: 612F105624A3503A7
+- expected_values:
+    2SERIES_UNEVEN_RUNNING_CYL_6: 6.35504
+  response: 612F105624A3503EE

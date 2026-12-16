@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     2SERIES_ENG_T_SWITCHED_OFF: 45.75
   response: 612F1046258D17D
+- expected_values:
+    2SERIES_ENG_T_SWITCHED_OFF: 85.5
+  response: 612F1046258D1B2
+- expected_values:
+    2SERIES_ENG_T_SWITCHED_OFF: 91.5
+  response: 612F1046258D1BA

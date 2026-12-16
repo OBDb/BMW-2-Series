@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_TIME_CNT_END_START: 4.5
   response: 612F105625800002D
+- expected_values:
+    2SERIES_TIME_CNT_END_START: 141.1
+  response: 612F1056258000583

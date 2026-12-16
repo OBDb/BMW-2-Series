@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     2SERIES_BAT_V_12: 11.8692
   response: 612F1046258157E
+- expected_values:
+    2SERIES_BAT_V_12: 13.0938
+  response: 612F1046258158B
+- expected_values:
+    2SERIES_BAT_V_12: 13.9416
+  response: 612F10462581594

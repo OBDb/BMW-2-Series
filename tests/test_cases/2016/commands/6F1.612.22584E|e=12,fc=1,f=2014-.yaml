@@ -4,5 +4,8 @@ test_cases:
     2SERIES_V_THROTTLE_VLV_1: 0.73975
   response: 612F10562584E025E
 - expected_values:
+    2SERIES_V_THROTTLE_VLV_1: 0.74097
+  response: 612F10562584E025F
+- expected_values:
     2SERIES_V_THROTTLE_VLV_1: 1.14502
   response: 612F10562584E03AA

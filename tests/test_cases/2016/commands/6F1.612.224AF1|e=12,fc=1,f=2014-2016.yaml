@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     2SERIES_EOT_80_DEGREES_110: 68.38226
   response: 612F105624AF1AF0F
+- expected_values:
+    2SERIES_EOT_80_DEGREES_110: 68.40515
+  response: 612F105624AF1AF1E
+- expected_values:
+    2SERIES_EOT_80_DEGREES_110: 68.40668
+  response: 612F105624AF1AF1F
