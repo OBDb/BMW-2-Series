@@ -2085,7 +2085,7 @@
   "signals": [
     {"id": "2SERIES_ENVIRONMENTAL_COND", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Environmental condition error"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5850"}, "freq": 1, "filter": { "from": 2014, "to": 2016 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5850"}, "freq": 1, "filter": { "from": 2014, "to": 2016 }, "dbgfilter": { "to": 2015 },
   "signals": [
     {"id": "2SERIES_SIG_V_ECT_SENS", "path": "Engine", "fmt": { "len": 16, "max": 319, "mul": 5, "div": 1024, "unit": "volts" }, "name": "Signal voltage of the coolant temperature sensor"}
   ]},
