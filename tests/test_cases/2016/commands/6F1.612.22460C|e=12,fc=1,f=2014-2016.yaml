@@ -1,0 +1,5 @@
+command_id: 6F1.612.22460C|e=12,fc=1,f=2014-2016
+test_cases:
+- expected_values:
+    2SERIES_BAT_V_RECORDED: 12.46981
+  response: 612F10562460C0213
