@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_REL_ECCENTRIC_ANG: -222.7
   response: 612F1056258A6F74D
+- expected_values:
+    2SERIES_REL_ECCENTRIC_ANG: -203.7
+  response: 612F1056258A6F80B

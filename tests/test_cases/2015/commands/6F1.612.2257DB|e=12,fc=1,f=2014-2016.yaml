@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_TGT_INT_MANIFOLD_P: 92.0125
   response: 612F1056257DB1CC1
+- expected_values:
+    2SERIES_TGT_INT_MANIFOLD_P: 101.125
+  response: 612F1056257DB1F9A
