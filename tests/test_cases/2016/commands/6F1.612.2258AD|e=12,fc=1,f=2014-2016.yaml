@@ -1,5 +1,8 @@
 command_id: 6F1.612.2258AD|e=12,fc=1,f=2014-2016
 test_cases:
 - expected_values:
+    2SERIES_OXYGEN_STORAGE_CAP: 27.1
+  response: 612F1056258AD010F
+- expected_values:
     2SERIES_OXYGEN_STORAGE_CAP: 75
   response: 612F1056258AD02EE

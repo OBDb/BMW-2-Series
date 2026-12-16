@@ -1,0 +1,5 @@
+command_id: 6F1.612.2259F3|e=12,fc=1,f=2014-2016
+test_cases:
+- expected_values:
+    2SERIES_ACT_INLET_SPREAD: 0
+  response: 612F1056259F30000

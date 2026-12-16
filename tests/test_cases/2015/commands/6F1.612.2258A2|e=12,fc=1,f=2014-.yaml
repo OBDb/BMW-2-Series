@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_ACT_ECCENTRIC_ANG: 26.6
   response: 612F1056258A2010A
+- expected_values:
+    2SERIES_ACT_ECCENTRIC_ANG: 31.1
+  response: 612F1056258A20137

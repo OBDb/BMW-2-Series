@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_ENG_STARTING_T: 90.75
   response: 612F104625882B9
+- expected_values:
+    2SERIES_ENG_STARTING_T: 92.25
+  response: 612F104625882BB

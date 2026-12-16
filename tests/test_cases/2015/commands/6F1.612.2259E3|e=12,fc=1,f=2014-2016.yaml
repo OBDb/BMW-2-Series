@@ -1,0 +1,8 @@
+command_id: 6F1.612.2259E3|e=12,fc=1,f=2014-2016
+test_cases:
+- expected_values:
+    2SERIES_THROTTLE_AIR_MASS_TGT: 0
+  response: 612F1056259E30000
+- expected_values:
+    2SERIES_THROTTLE_AIR_MASS_TGT: 7.46875
+  response: 612F1056259E300EF

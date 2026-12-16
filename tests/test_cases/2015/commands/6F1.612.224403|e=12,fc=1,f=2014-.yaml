@@ -5,3 +5,8 @@ test_cases:
   response: |-
     612F11007624403004E
     612F12107C1FFFFFFFF
+- expected_values:
+    2SERIES_FUEL_CONS_SINCE_LAST: 625.13843
+  response: |-
+    612F11007624403004E
+    612F121246EFFFFFFFF

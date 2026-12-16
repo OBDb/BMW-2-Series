@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_RPM_HIRES: 894.5
   response: 612F10562592A06FD
+- expected_values:
+    2SERIES_RPM_HIRES: 946
+  response: 612F10562592A0764
