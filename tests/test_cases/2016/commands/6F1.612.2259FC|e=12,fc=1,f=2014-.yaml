@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     2SERIES_IGN_ANG_OUTPUT: 0
   response: 612F1046259FC00
+- expected_values:
+    2SERIES_IGN_ANG_OUTPUT: -17.25
+  response: 612F1046259FCE9
+- expected_values:
+    2SERIES_IGN_ANG_OUTPUT: -9.75
+  response: 612F1046259FCF3

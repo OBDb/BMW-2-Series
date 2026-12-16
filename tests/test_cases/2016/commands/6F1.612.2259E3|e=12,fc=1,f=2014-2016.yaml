@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     2SERIES_THROTTLE_AIR_MASS_TGT: 0
   response: 612F1056259E30000
+- expected_values:
+    2SERIES_THROTTLE_AIR_MASS_TGT: 3.9375
+  response: 612F1056259E3007E
+- expected_values:
+    2SERIES_THROTTLE_AIR_MASS_TGT: 5.4375
+  response: 612F1056259E300AE

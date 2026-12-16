@@ -4,5 +4,14 @@ test_cases:
     2SERIES_FILTERED_SPARK_2: 0
   response: 612F1056258E60000
 - expected_values:
+    2SERIES_FILTERED_SPARK_2: 1.585
+  response: 612F1056258E60631
+- expected_values:
     2SERIES_FILTERED_SPARK_2: 1.589
   response: 612F1056258E60635
+- expected_values:
+    2SERIES_FILTERED_SPARK_2: 1.691
+  response: 612F1056258E6069B
+- expected_values:
+    2SERIES_FILTERED_SPARK_2: 1.873
+  response: 612F1056258E60751

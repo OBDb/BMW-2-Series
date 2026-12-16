@@ -4,5 +4,11 @@ test_cases:
     2SERIES_ENG_RUN_TIME_CNT: 2.6
   response: 612F1056259DD001A
 - expected_values:
+    2SERIES_ENG_RUN_TIME_CNT: 141.1
+  response: 612F1056259DD0583
+- expected_values:
+    2SERIES_ENG_RUN_TIME_CNT: 218.6
+  response: 612F1056259DD088A
+- expected_values:
     2SERIES_ENG_RUN_TIME_CNT: 222.4
   response: 612F1056259DD08B0

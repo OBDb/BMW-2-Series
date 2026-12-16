@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_GEN_CURRENT: 0
   response: 612F1056246040000
+- expected_values:
+    2SERIES_GEN_CURRENT: 29.625
+  response: 612F10562460400ED

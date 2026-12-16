@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_ROAD_LONGITUDINAL: -1.15
   response: 612F10562480D04E9
+- expected_values:
+    2SERIES_ROAD_LONGITUDINAL: 1.8
+  response: 612F10562480D0524

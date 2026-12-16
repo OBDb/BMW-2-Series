@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_VEH_DIST_VIA_CAN: 145330
   response: 612F10562586738C5
+- expected_values:
+    2SERIES_VEH_DIST_VIA_CAN: 145410
+  response: 612F10562586738CD

@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     2SERIES_FUEL_T: 42
   response: 612F104624AD578
+- expected_values:
+    2SERIES_FUEL_T: 75.75
+  response: 612F104624AD5A5
+- expected_values:
+    2SERIES_FUEL_T: 81
+  response: 612F104624AD5AC
