@@ -477,7 +477,7 @@
   "signals": [
     {"id": "2SERIES_LAMBDA_TGT_LIM_BANK_2", "path": "Engine", "fmt": { "len": 16, "max": 15.99, "div": 4096, "unit": "scalar" }, "name": "Lambda target limit bank 2"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4712"}, "freq": 3600, "filter": { "from": 2014 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4712"}, "freq": 3600, "filter": { "from": 2014 }, "dbgfilter": { "to": 2015, "from": 2017 },
   "signals": [
     {"id": "2SERIES_NUM_DENSE_EVAP", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Number of dense EVAP systems recognized by diagnosis"}
   ]},
