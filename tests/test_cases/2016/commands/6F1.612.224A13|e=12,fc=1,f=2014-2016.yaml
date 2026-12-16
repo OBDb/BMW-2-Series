@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_LAMBDA_PROBE_V_AFTER: 0.45996
   response: 612F105624A13012B
+- expected_values:
+    2SERIES_LAMBDA_PROBE_V_AFTER: 0.77734
+  response: 612F105624A13016C

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_EOT_110_DEGREES_135: 0
   response: 612F105624AF20000
+- expected_values:
+    2SERIES_EOT_110_DEGREES_135: 1.35803
+  response: 612F105624AF2037A

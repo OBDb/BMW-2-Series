@@ -1,0 +1,8 @@
+command_id: 6F1.612.22587E|e=12,fc=1,f=2014-2016
+test_cases:
+- expected_values:
+    2SERIES_ENG_T_REFERENCE: 40.5
+  response: 612F10462587E76
+- expected_values:
+    2SERIES_ENG_T_REFERENCE: 41.25
+  response: 612F10462587E77

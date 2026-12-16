@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     2SERIES_TGT_AIR_MASS_FLOW: 0
   response: 612F1056257A10000
+- expected_values:
+    2SERIES_TGT_AIR_MASS_FLOW: 18.6
+  response: 612F1056257A100BA
+- expected_values:
+    2SERIES_TGT_AIR_MASS_FLOW: 53.4
+  response: 612F1056257A10216

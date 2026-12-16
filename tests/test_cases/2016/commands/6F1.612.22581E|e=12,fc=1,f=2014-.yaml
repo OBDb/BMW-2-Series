@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     2SERIES_IAT_LINEAR_CONVERTED: 9
   response: 612F10462581E4C
+- expected_values:
+    2SERIES_IAT_LINEAR_CONVERTED: 12
+  response: 612F10462581E50
+- expected_values:
+    2SERIES_IAT_LINEAR_CONVERTED: 14.25
+  response: 612F10462581E53

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_EXH_VLV_CLOSING_ANG: 0
   response: 612F10562581C0000
+- expected_values:
+    2SERIES_EXH_VLV_CLOSING_ANG: 19.3125
+  response: 612F10562581C09A8

@@ -1,0 +1,8 @@
+command_id: 6F1.612.2259DD|e=12,fc=1,f=2014-2016
+test_cases:
+- expected_values:
+    2SERIES_ENG_RUN_TIME_CNT: 2.6
+  response: 612F1056259DD001A
+- expected_values:
+    2SERIES_ENG_RUN_TIME_CNT: 222.4
+  response: 612F1056259DD08B0

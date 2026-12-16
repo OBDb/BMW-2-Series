@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_PERIOD_DUR_AIR_MASS: 0
   response: 612F1056258AE0000
+- expected_values:
+    2SERIES_PERIOD_DUR_AIR_MASS: 0.444
+  response: 612F1056258AE1158

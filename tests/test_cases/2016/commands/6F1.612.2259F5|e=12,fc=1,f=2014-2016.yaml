@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_TGT_EXH_SPREAD_VARIABLE: 0
   response: 612F1056259F50000
+- expected_values:
+    2SERIES_TGT_EXH_SPREAD_VARIABLE: 115
+  response: 612F1056259F5047E
