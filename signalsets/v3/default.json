@@ -193,7 +193,7 @@
   "signals": [
     {"id": "2SERIES_KILOMETERS_OIL", "path": "Engine", "fmt": { "len": 16, "max": 655350, "mul": 10, "unit": "kilometers" }, "name": "Kilometers of oil"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4405"}, "freq": 1, "filter": { "from": 2014, "to": 2016 }, "dbgfilter": { "to": 2015 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4405"}, "freq": 1, "filter": { "from": 2014, "to": 2016 }, "dbgfilter": { "to": 2014 },
   "signals": [
     {"id": "2SERIES_SENS_RAW_OIL_LEVEL", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Sensor raw value oil level"}
   ]},
@@ -213,7 +213,7 @@
   "signals": [
     {"id": "2SERIES_EOT_DME_K", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273.15, "div": 10, "add": -273.15, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4409"}, "freq": 1, "filter": { "from": 2014, "to": 2016 }, "dbgfilter": { "to": 2015 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4409"}, "freq": 1, "filter": { "from": 2014, "to": 2016 }, "dbgfilter": { "to": 2014 },
   "signals": [
     {"id": "2SERIES_UNFILTERED_OIL_LEVEL", "path": "Engine", "fmt": { "len": 8, "max": 74.7, "mul": 75, "div": 256, "unit": "scalar" }, "name": "Unfiltered oil level"}
   ]},
@@ -1677,7 +1677,7 @@
   "signals": [
     {"id": "2SERIES_LOW_PASS_FILTERED_P", "path": "Engine", "fmt": { "len": 16, "max": 255, "div": 256, "unit": "kilopascal" }, "name": "Low-pass filtered intake manifold pressure"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "573A"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2015, "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "573A"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2014, "from": 2017 },
   "signals": [
     {"id": "2SERIES_INT_MANIFOLD_TGT_P", "path": "Engine", "fmt": { "len": 16, "max": 127, "min": -128, "div": 256, "sign": true, "unit": "kilopascal" }, "name": "Intake manifold target differential pressure"}
   ]},
@@ -1721,7 +1721,7 @@
   "signals": [
     {"id": "2SERIES_ALTITUDE_CORR_FACTOR", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "degrees" }, "name": "Altitude correction factor"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5781"}, "freq": 1, "filter": { "from": 2014, "to": 2016 }, "dbgfilter": { "to": 2015 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5781"}, "freq": 1, "filter": { "from": 2014, "to": 2016 }, "dbgfilter": { "to": 2014 },
   "signals": [
     {"id": "2SERIES_V_REAR_CAT_SENS", "path": "Engine", "fmt": { "len": 16, "max": 2, "div": 32767, "unit": "scalar" }, "name": "Voltage of rear cat sensor lambda"}
   ]},
@@ -1801,7 +1801,7 @@
   "signals": [
     {"id": "2SERIES_INT_MANIFOLD_P_P", "path": "Engine", "fmt": { "len": 16, "max": 255, "div": 256, "unit": "kilopascal" }, "name": "Intake manifold pressure from the manifold pressure sensor"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "57D0"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2015, "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "57D0"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2014, "from": 2017 },
   "signals": [
     {"id": "2SERIES_FILTERED_P_DIFF", "path": "Engine", "fmt": { "len": 16, "max": 127, "min": -128, "div": 256, "sign": true, "unit": "kilopascal" }, "name": "Filtered pressure difference, ambient minus intake manifold"}
   ]},
@@ -1853,7 +1853,7 @@
   "signals": [
     {"id": "2SERIES_ECT_DME", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273.15, "div": 10, "add": -273.15, "unit": "celsius" }, "name": "Engine coolant temperature"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5807"}, "freq": 3600, "filter": { "from": 2014 }, "dbgfilter": { "to": 2015, "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5807"}, "freq": 3600, "filter": { "from": 2014 }, "dbgfilter": { "to": 2014, "from": 2017 },
   "signals": [
     {"id": "2SERIES_FACTOR_LAMBDA_CTRL_1", "path": "Engine", "fmt": { "len": 16, "max": 2, "div": 32767, "unit": "scalar" }, "name": "Factor from lambda control adaptation for bank 1"}
   ]},
@@ -1869,7 +1869,7 @@
   "signals": [
     {"id": "2SERIES_SENS_T", "path": "Engine", "fmt": { "len": 16, "max": 6148, "mul": 3, "div": 32, "add": 5, "unit": "celsius" }, "name": "Sensor temperature"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "580B"}, "freq": 1, "filter": { "from": 2014, "to": 2016 }, "dbgfilter": { "to": 2015 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "580B"}, "freq": 1, "filter": { "from": 2014, "to": 2016 }, "dbgfilter": { "to": 2014 },
   "signals": [
     {"id": "2SERIES_INT_MAP", "path": "Engine", "fmt": { "len": 16, "max": 255, "div": 256, "unit": "kilopascal" }, "name": "Intake manifold absolute pressure"}
   ]},
@@ -2105,7 +2105,7 @@
   "signals": [
     {"id": "2SERIES_FAST_AVG_LAMBDA_CTRL_2", "path": "Engine", "fmt": { "len": 16, "max": 2, "div": 32767, "unit": "scalar" }, "name": "Fast average of the lambda control factor bank 2"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5862"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2015, "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5862"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2014, "from": 2017 },
   "signals": [
     {"id": "2SERIES_TGT_OIL_P", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "kilopascal" }, "name": "Target oil pressure"}
   ]},
@@ -2293,7 +2293,7 @@
   "signals": [
     {"id": "2SERIES_NUM_RECOGNIZED_VVT", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Number of recognized VVT position control error warnings, irreversible"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58A5"}, "freq": 3600, "filter": { "from": 2014 }, "dbgfilter": { "to": 2015, "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58A5"}, "freq": 3600, "filter": { "from": 2014 }, "dbgfilter": { "to": 2014, "from": 2017 },
   "signals": [
     {"id": "2SERIES_NUM_DETECTED_VVT_POS_CTRL", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Number of detected VVT position control error warnings, reversible"}
   ]},
