@@ -1,5 +1,8 @@
 command_id: 6F1.612.225850|e=12,fc=1,f=2014-2016
 test_cases:
 - expected_values:
+    2SERIES_SIG_V_ECT_SENS: 0.55664
+  response: 612F1056258500072
+- expected_values:
     2SERIES_SIG_V_ECT_SENS: 0.80566
   response: 612F10562585000A5

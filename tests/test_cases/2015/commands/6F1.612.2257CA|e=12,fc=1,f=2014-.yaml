@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     2SERIES_INT_MANIFOLD_P_P: 91.875
   response: 612F1056257CA5BE0
+- expected_values:
+    2SERIES_INT_MANIFOLD_P_P: 101.30078
+  response: 612F1056257CA654D
