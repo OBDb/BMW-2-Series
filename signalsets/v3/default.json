@@ -345,7 +345,7 @@
   "signals": [
     {"id": "2SERIES_ACT_INT_SPREAD", "path": "Engine", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "degrees" }, "name": "Actual intake spread"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4530"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2015, "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4530"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2014, "from": 2017 },
   "signals": [
     {"id": "2SERIES_INJ_MODE_0", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Injection mode 0"}
   ]},
@@ -813,7 +813,7 @@
   "signals": [
     {"id": "2SERIES_TRANS_OIL_T_80_109", "path": "Transmission", "fmt": { "len": 16, "max": 99.99, "mul": 25, "div": 16384, "unit": "percent" }, "name": "Transmission oil temperature between 80 degrees and 109 degrees"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4AF7"}, "freq": 5, "filter": { "from": 2014 }, "dbgfilter": { "to": 2015, "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4AF7"}, "freq": 5, "filter": { "from": 2014 }, "dbgfilter": { "to": 2014, "from": 2017 },
   "signals": [
     {"id": "2SERIES_TRANS_OIL_T_110_124", "path": "Transmission", "fmt": { "len": 16, "max": 99.99, "mul": 25, "div": 16384, "unit": "percent" }, "name": "Transmission oil temperature between 110 degrees and 124 degrees"}
   ]},
@@ -845,7 +845,7 @@
   "signals": [
     {"id": "2SERIES_AAT_GREATER_THAN_39", "path": "Engine", "fmt": { "len": 16, "max": 99.99, "mul": 25, "div": 16384, "unit": "percent" }, "name": "Ambient temperature greater than 39 degrees"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4B10"}, "freq": 1, "filter": { "from": 2014, "to": 2016 }, "dbgfilter": { "to": 2015 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4B10"}, "freq": 1, "filter": { "from": 2014, "to": 2016 }, "dbgfilter": { "to": 2014 },
   "signals": [
     {"id": "2SERIES_SUPER_KNOCK", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Super knock"}
   ]},
@@ -1777,7 +1777,7 @@
   "signals": [
     {"id": "2SERIES_TGT_SPD_ELEC_FAN", "path": "Engine", "fmt": { "len": 16, "max": 99.99, "mul": 25, "div": 16384, "unit": "percent" }, "name": "Target speed electric fan heat management default"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "57B4"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2015, "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "57B4"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2014, "from": 2017 },
   "signals": [
     {"id": "2SERIES_TGT_SPD_ELEC_WATER", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "rpm" }, "name": "Target speed of electric water pump for turbocharger bearing housing cooling"}
   ]},
@@ -1833,7 +1833,7 @@
   "signals": [
     {"id": "2SERIES_OP_STAT_ELECTRICAL", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Operating status of the electrical wastegate"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "57F5"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2015, "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "57F5"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2014, "from": 2017 },
   "signals": [
     {"id": "2SERIES_AVG_MEAS_AIR_MASS", "path": "Engine", "fmt": { "len": 16, "max": 2, "div": 32767, "unit": "scalar" }, "name": "Average of measured air mass meter values for mass flow diagnosis at idle, LL"}
   ]},
@@ -1881,7 +1881,7 @@
   "signals": [
     {"id": "2SERIES_IAT_DME", "path": "Engine", "fmt": { "len": 8, "max": 143.25, "min": -48, "mul": 0.75, "add": -48, "unit": "celsius" }, "name": "Intake air temperature", "suggestedMetric": "intakeAirTemperature"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5811"}, "freq": 1, "filter": { "from": 2014, "to": 2016 }, "dbgfilter": { "to": 2015 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5811"}, "freq": 1, "filter": { "from": 2014, "to": 2016 }, "dbgfilter": { "to": 2014 },
   "signals": [
     {"id": "2SERIES_ENG_OIL_LEVEL", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Engine oil level"}
   ]},
@@ -1945,7 +1945,7 @@
   "signals": [
     {"id": "2SERIES_OIL_TEMP_V2", "path": "Engine", "fmt": { "len": 8, "max": 195, "min": -40, "add": -60, "unit": "celsius" }, "name": "Engine oil temperature, variant 2"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5823"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2015, "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5823"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2014, "from": 2017 },
   "signals": [
     {"id": "2SERIES_SHUTDOWN_TIME", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "seconds" }, "name": "Shutdown time"}
   ]},
@@ -2013,7 +2013,7 @@
   "signals": [
     {"id": "2SERIES_REL_TQ_MIS_DETECTION", "path": "Engine", "fmt": { "len": 8, "max": 99.6, "mul": 25, "div": 64, "unit": "percent" }, "name": "Relative torque for misfire detection"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "583A"}, "freq": 5, "filter": { "from": 2014 }, "dbgfilter": { "to": 2015, "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "583A"}, "freq": 5, "filter": { "from": 2014 }, "dbgfilter": { "to": 2014, "from": 2017 },
   "signals": [
     {"id": "2SERIES_IAT_START", "path": "Engine", "fmt": { "len": 8, "max": 143, "min": -48, "mul": 3, "div": 4, "add": -48, "unit": "celsius" }, "name": "Intake air temperature at start"}
   ]},
@@ -2109,7 +2109,7 @@
   "signals": [
     {"id": "2SERIES_TGT_OIL_P", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "kilopascal" }, "name": "Target oil pressure"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5866"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2015, "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5866"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2014, "from": 2017 },
   "signals": [
     {"id": "2SERIES_REL_LEVEL_ENG_OIL", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Relative level of the engine oil"}
   ]},
@@ -2197,7 +2197,7 @@
   "signals": [
     {"id": "2SERIES_REFERENCE_LEVEL", "path": "Engine", "fmt": { "len": 16, "max": 5, "div": 13107, "unit": "volts" }, "name": "Reference level knock control"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5887"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2015, "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5887"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2014, "from": 2017 },
   "signals": [
     {"id": "2SERIES_DEGREE_UTILIZATION_1", "path": "Engine", "fmt": { "len": 16, "max": 327, "div": 200, "unit": "scalar" }, "name": "Degree of utilization generator 1"}
   ]},
@@ -2349,7 +2349,7 @@
   "signals": [
     {"id": "2SERIES_TQ_LOSS_MONITORING", "path": "Engine", "fmt": { "len": 16, "max": 99.99, "min": -100, "mul": 25, "div": 8192, "sign": true, "unit": "percent" }, "name": "Torque loss monitoring"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58CD"}, "freq": 1, "filter": { "from": 2014, "to": 2016 }, "dbgfilter": { "to": 2015 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58CD"}, "freq": 1, "filter": { "from": 2014, "to": 2016 }, "dbgfilter": { "to": 2014 },
   "signals": [
     {"id": "2SERIES_V_BEHIND_VVT_MOTOR", "path": "Engine", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "Voltage behind VVT motor relay"}
   ]},
@@ -2405,7 +2405,7 @@
   "signals": [
     {"id": "2SERIES_FILTERED_SPARK_1", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "milliseconds" }, "name": "Filtered spark burning time cylinder 1"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58E6"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2015, "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58E6"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2014, "from": 2017 },
   "signals": [
     {"id": "2SERIES_FILTERED_SPARK_2", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "milliseconds" }, "name": "Filtered spark burning time cylinder 2"}
   ]},
