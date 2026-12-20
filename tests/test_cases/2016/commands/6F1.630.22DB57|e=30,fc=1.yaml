@@ -20,3 +20,8 @@ test_cases:
   response: |-
     630F1100A62DB57FFFF
     630F121FEC0000003FF
+- expected_values:
+    2SERIES_B_MODE: 1
+  response: |-
+    630F1100A62DB57FFFF
+    630F121FFE2FFFE03FF
