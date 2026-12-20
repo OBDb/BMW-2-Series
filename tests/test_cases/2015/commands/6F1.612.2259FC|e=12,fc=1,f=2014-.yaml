@@ -4,5 +4,8 @@ test_cases:
     2SERIES_IGN_ANG_OUTPUT: 0
   response: 612F1046259FC00
 - expected_values:
+    2SERIES_IGN_ANG_OUTPUT: -9
+  response: 612F1046259FCF4
+- expected_values:
     2SERIES_IGN_ANG_OUTPUT: -7.5
   response: 612F1046259FCF6

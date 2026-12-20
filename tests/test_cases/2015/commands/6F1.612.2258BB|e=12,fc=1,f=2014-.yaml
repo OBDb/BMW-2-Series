@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_VARIABLE_VLV_TIM_MOTOR_CURRENT: 0
   response: 612F1056258BB0000
+- expected_values:
+    2SERIES_VARIABLE_VLV_TIM_MOTOR_CURRENT: 0.09766
+  response: 612F1056258BB0010

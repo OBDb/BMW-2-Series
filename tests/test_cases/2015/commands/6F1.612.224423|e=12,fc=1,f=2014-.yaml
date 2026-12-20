@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     2SERIES_OIL_P_REGULATOR_D: 0.00037
   response: 612F105624423000C
+- expected_values:
+    2SERIES_OIL_P_REGULATOR_D: 0.0004
+  response: 612F105624423000D
