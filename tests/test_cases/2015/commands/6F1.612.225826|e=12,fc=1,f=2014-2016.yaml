@@ -1,0 +1,5 @@
+command_id: 6F1.612.225826|e=12,fc=1,f=2014-2016
+test_cases:
+- expected_values:
+    2SERIES_THROTTLE_VLV_ANG_1: 3.92157
+  response: 612F1046258260A
