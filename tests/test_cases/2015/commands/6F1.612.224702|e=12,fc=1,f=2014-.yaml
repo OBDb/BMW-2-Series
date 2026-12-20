@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_OFFSET_CORRECTED_V: 0
   response: 612F1056247020000
+- expected_values:
+    2SERIES_OFFSET_CORRECTED_V: 1.48047
+  response: 612F1056247020BD8
