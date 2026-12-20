@@ -1,0 +1,5 @@
+command_id: 6F1.612.2258FB|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    2SERIES_DELTA_PROBE_OFFSET: 0.0047
+  response: 612F1056258FB009A

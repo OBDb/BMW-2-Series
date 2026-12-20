@@ -1,0 +1,8 @@
+command_id: 6F1.612.2259FC|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    2SERIES_IGN_ANG_OUTPUT: 0
+  response: 612F1046259FC00
+- expected_values:
+    2SERIES_IGN_ANG_OUTPUT: -7.5
+  response: 612F1046259FCF6
