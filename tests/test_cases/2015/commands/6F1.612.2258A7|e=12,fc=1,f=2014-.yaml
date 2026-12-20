@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     2SERIES_SHUTDOWN_TIME_REL: 2
   response: 612F1056258A70002
+- expected_values:
+    2SERIES_SHUTDOWN_TIME_REL: 105
+  response: 612F1056258A70069
+- expected_values:
+    2SERIES_SHUTDOWN_TIME_REL: 106
+  response: 612F1056258A7006A
+- expected_values:
+    2SERIES_SHUTDOWN_TIME_REL: 107
+  response: 612F1056258A7006B

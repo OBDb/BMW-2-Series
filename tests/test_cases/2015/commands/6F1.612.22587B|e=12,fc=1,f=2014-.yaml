@@ -1,5 +1,11 @@
 command_id: 6F1.612.22587B|e=12,fc=1,f=2014-
 test_cases:
 - expected_values:
+    2SERIES_VARIABLE_VLV_TIM_TGT: 0.1709
+  response: 612F10562587B001C
+- expected_values:
     2SERIES_VARIABLE_VLV_TIM_TGT: 2.98462
   response: 612F10562587B01E9
+- expected_values:
+    2SERIES_VARIABLE_VLV_TIM_TGT: -4.22363
+  response: 612F10562587BFD4C

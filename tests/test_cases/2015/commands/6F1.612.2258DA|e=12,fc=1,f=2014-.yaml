@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     2SERIES_COORDINATED_TQ: 4.30756
   response: 612F1056258DA0B07
+- expected_values:
+    2SERIES_COORDINATED_TQ: 6.95648
+  response: 612F1056258DA11CF

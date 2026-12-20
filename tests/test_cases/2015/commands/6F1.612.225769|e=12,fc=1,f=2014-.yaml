@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_TGT_STROKE_ADJ: 0
   response: 612F1056257690000
+- expected_values:
+    2SERIES_TGT_STROKE_ADJ: 0.932
+  response: 612F10562576903A4

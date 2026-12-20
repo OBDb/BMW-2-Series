@@ -1,5 +1,11 @@
 command_id: 6F1.612.2259F7|e=12,fc=1,f=2014-2016
 test_cases:
 - expected_values:
+    2SERIES_TGT_INLET_SPREAD: 0
+  response: 612F1056259F70000
+- expected_values:
     2SERIES_TGT_INLET_SPREAD: 121.5
   response: 612F1056259F704BF
+- expected_values:
+    2SERIES_TGT_INLET_SPREAD: 122.3
+  response: 612F1056259F704C7

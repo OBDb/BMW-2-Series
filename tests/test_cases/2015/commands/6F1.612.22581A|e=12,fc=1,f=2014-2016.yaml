@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_INLET_VLV_OPENING: 0
   response: 612F10562581A0000
+- expected_values:
+    2SERIES_INLET_VLV_OPENING: 0.30469
+  response: 612F10562581A0027

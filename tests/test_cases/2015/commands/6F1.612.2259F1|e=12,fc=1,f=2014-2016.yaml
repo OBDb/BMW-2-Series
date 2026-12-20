@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_ACT_EXH_SPREAD_12: 0
   response: 612F1056259F10000
+- expected_values:
+    2SERIES_ACT_EXH_SPREAD_12: 119.8
+  response: 612F1056259F104AE

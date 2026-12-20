@@ -1,5 +1,11 @@
 command_id: 6F1.612.22588C|e=12,fc=1,f=2014-
 test_cases:
 - expected_values:
+    2SERIES_CERAMIC_T_WIDE_RANGE: -273
+  response: 612F10562588C0000
+- expected_values:
+    2SERIES_CERAMIC_T_WIDE_RANGE: 565.27969
+  response: 612F10562588C8BBD
+- expected_values:
     2SERIES_CERAMIC_T_WIDE_RANGE: 705.20157
   response: 612F10562588CA30F

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_BOOST_P_SENS_AVG: 0
   response: 612F1056257C10000
+- expected_values:
+    2SERIES_BOOST_P_SENS_AVG: 99.225
+  response: 612F1056257C11F02

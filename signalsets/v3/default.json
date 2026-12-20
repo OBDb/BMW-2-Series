@@ -189,7 +189,7 @@
   "signals": [
     {"id": "2SERIES_FUEL_CONS_SINCE_LAST", "path": "Engine", "fmt": { "len": 32, "max": 524287, "div": 8192, "unit": "scalar" }, "name": "Fuel consumption since the last oil change"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4404"}, "freq": 3600, "filter": { "from": 2014 }, "dbgfilter": { "to": 2015, "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4404"}, "freq": 3600, "filter": { "from": 2014 }, "dbgfilter": { "to": 2014, "from": 2017 },
   "signals": [
     {"id": "2SERIES_KILOMETERS_OIL", "path": "Engine", "fmt": { "len": 16, "max": 655350, "mul": 10, "unit": "kilometers" }, "name": "Kilometers of oil"}
   ]},
@@ -229,7 +229,7 @@
   "signals": [
     {"id": "2SERIES_OIL_COND_SENS_STAT", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Oil condition sensor status"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4421"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2015, "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4421"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2014, "from": 2017 },
   "signals": [
     {"id": "2SERIES_OIL_P_REGULATOR_P", "path": "Engine", "fmt": { "len": 16, "max": 1, "min": -1, "div": 32767, "sign": true, "unit": "scalar" }, "name": "Oil pressure regulator P component"}
   ]},
@@ -273,7 +273,7 @@
   "signals": [
     {"id": "2SERIES_EXH_CAM_POS", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "degrees" }, "name": "Exhaust camshaft position"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "450C"}, "freq": 3600, "filter": { "from": 2014, "to": 2016 }, "dbgfilter": { "to": 2015 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "450C"}, "freq": 3600, "filter": { "from": 2014, "to": 2016 }, "dbgfilter": { "to": 2014 },
   "signals": [
     {"id": "2SERIES_CRANK_ADPT_INT_TAKES", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Crankshaft adaptation intake takes place"}
   ]},
@@ -293,7 +293,7 @@
   "signals": [
     {"id": "2SERIES_VARIABLE_VLV_TIM_OVERLOAD", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Variable valve timing overload, stuck actuator"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4516"}, "freq": 3600, "filter": { "from": 2014 }, "dbgfilter": { "to": 2015, "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4516"}, "freq": 3600, "filter": { "from": 2014 }, "dbgfilter": { "to": 2014, "from": 2017 },
   "signals": [
     {"id": "2SERIES_VARIABLE_VLV_TIM_STOP", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Variable valve timing stop learning status"}
   ]},
@@ -353,7 +353,7 @@
   "signals": [
     {"id": "2SERIES_INJ_MODE_1", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Injection mode 1"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4532"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2015, "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4532"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2014, "from": 2017 },
   "signals": [
     {"id": "2SERIES_INJ_MODE_2", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Injection mode 2"}
   ]},
@@ -397,7 +397,7 @@
   "signals": [
     {"id": "2SERIES_BAT_CURRENT", "path": "Engine", "fmt": { "len": 16, "max": 5042, "min": -200, "mul": 2, "div": 25, "add": -200, "unit": "amps" }, "name": "Battery current"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "460A"}, "freq": 5, "filter": { "from": 2014, "to": 2016 }, "dbgfilter": { "to": 2015 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "460A"}, "freq": 5, "filter": { "from": 2014, "to": 2016 }, "dbgfilter": { "to": 2014 },
   "signals": [
     {"id": "2SERIES_CURRENT_BAT_V", "path": "Engine", "fmt": { "len": 16, "max": 983, "mul": 3, "div": 200, "unit": "volts" }, "name": "Current battery voltage"}
   ]},
@@ -465,7 +465,7 @@
   "signals": [
     {"id": "2SERIES_GEARBOX_INPUT_SPD", "path": "Engine", "fmt": { "len": 16, "max": 9523, "mul": 2381, "div": 16384, "unit": "rpm" }, "name": "Gearbox input speed"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4702"}, "freq": 3600, "filter": { "from": 2014 }, "dbgfilter": { "to": 2015, "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4702"}, "freq": 3600, "filter": { "from": 2014 }, "dbgfilter": { "to": 2014, "from": 2017 },
   "signals": [
     {"id": "2SERIES_OFFSET_CORRECTED_V", "path": "Engine", "fmt": { "len": 16, "max": 31.99, "div": 2048, "unit": "volts" }, "name": "Offset corrected probe voltage before catalyst, wide-range lambda probe"}
   ]},
@@ -477,7 +477,7 @@
   "signals": [
     {"id": "2SERIES_LAMBDA_TGT_LIM_BANK_2", "path": "Engine", "fmt": { "len": 16, "max": 15.99, "div": 4096, "unit": "scalar" }, "name": "Lambda target limit bank 2"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4712"}, "freq": 3600, "filter": { "from": 2014 }, "dbgfilter": { "to": 2015, "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4712"}, "freq": 3600, "filter": { "from": 2014 }, "dbgfilter": { "to": 2014, "from": 2017 },
   "signals": [
     {"id": "2SERIES_NUM_DENSE_EVAP", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Number of dense EVAP systems recognized by diagnosis"}
   ]},
@@ -729,7 +729,7 @@
   "signals": [
     {"id": "2SERIES_OP_HOURS_CNT", "path": "Engine", "fmt": { "len": 32, "max": 429496729, "div": 10, "unit": "seconds" }, "name": "Operating hours counter accurate to the second"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4ABF"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2015, "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4ABF"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2014, "from": 2017 },
   "signals": [
     {"id": "2SERIES_CONS_WITHOUT", "path": "Engine", "fmt": { "len": 16, "max": 255, "div": 257, "unit": "litersPerHour" }, "name": "Consumption without regulator"}
   ]},
@@ -2045,7 +2045,7 @@
   "signals": [
     {"id": "2SERIES_T_CTRL_UNIT_V", "path": "Engine", "fmt": { "len": 8, "max": 4.98, "mul": 5, "div": 256, "unit": "volts" }, "name": "Temperature control unit voltage"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5844"}, "freq": 5, "filter": { "from": 2014 }, "dbgfilter": { "to": 2015, "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5844"}, "freq": 5, "filter": { "from": 2014 }, "dbgfilter": { "to": 2014, "from": 2017 },
   "signals": [
     {"id": "2SERIES_GEN_1_CHIP_T", "path": "Engine", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "celsius" }, "name": "Generator 1 chip temperature"}
   ]},
@@ -2069,7 +2069,7 @@
   "signals": [
     {"id": "2SERIES_LAMBDA_PROBE_V_2", "path": "Engine", "fmt": { "len": 16, "max": 319, "mul": 5, "div": 1024, "unit": "volts" }, "name": "Lambda probe voltage behind the catalyst, bank 2"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "584C"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2015, "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "584C"}, "freq": 1, "filter": { "from": 2014 }, "dbgfilter": { "to": 2014, "from": 2017 },
   "signals": [
     {"id": "2SERIES_V_THROTTLE_VLV_2", "path": "Engine", "fmt": { "len": 16, "max": 79.99, "mul": 5, "div": 4096, "unit": "volts" }, "name": "Voltage throttle valve potentiometer 2"}
   ]},
@@ -2265,7 +2265,7 @@
   "signals": [
     {"id": "2SERIES_DUTY_ZERO_GEAR_SENS", "path": "Transmission", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "percent" }, "name": "Duty cycle zero gear sensor"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "589D"}, "freq": 3600, "filter": { "from": 2014 }, "dbgfilter": { "to": 2015, "from": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "589D"}, "freq": 3600, "filter": { "from": 2014 }, "dbgfilter": { "to": 2014, "from": 2017 },
   "signals": [
     {"id": "2SERIES_NUM_DETECTED_VVT_POS", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Number of detected VVT position control errors"}
   ]},
@@ -2353,7 +2353,7 @@
   "signals": [
     {"id": "2SERIES_V_BEHIND_VVT_MOTOR", "path": "Engine", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "Voltage behind VVT motor relay"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58D1"}, "freq": 5, "filter": { "from": 2014, "to": 2016 }, "dbgfilter": { "to": 2015 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58D1"}, "freq": 5, "filter": { "from": 2014, "to": 2016 }, "dbgfilter": { "to": 2014 },
   "signals": [
     {"id": "2SERIES_ENG_T_SWITCHED_OFF", "path": "Engine", "fmt": { "len": 8, "max": 143, "min": -48, "mul": 3, "div": 4, "add": -48, "unit": "celsius" }, "name": "Engine temperature when switched off"}
   ]},

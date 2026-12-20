@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     2SERIES_TQ_LOSS_MONITORING: 5.10864
   response: 612F1056258CC068A
+- expected_values:
+    2SERIES_TQ_LOSS_MONITORING: 6.70776
+  response: 612F1056258CC0896

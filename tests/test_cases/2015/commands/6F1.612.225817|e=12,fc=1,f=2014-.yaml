@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_AAT_12_2: 9
   response: 612F1046258174C
+- expected_values:
+    2SERIES_AAT_12_2: 10.5
+  response: 612F1046258174E

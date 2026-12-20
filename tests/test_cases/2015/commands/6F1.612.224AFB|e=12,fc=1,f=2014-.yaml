@@ -1,5 +1,8 @@
 command_id: 6F1.612.224AFB|e=12,fc=1,f=2014-
 test_cases:
 - expected_values:
+    2SERIES_AAT_3_DEGREES_19: 0
+  response: 612F105624AFB0000
+- expected_values:
     2SERIES_AAT_3_DEGREES_19: 4.73938
   response: 612F105624AFB0C22
