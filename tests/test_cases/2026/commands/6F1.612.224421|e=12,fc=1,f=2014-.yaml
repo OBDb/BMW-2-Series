@@ -1,0 +1,23 @@
+command_id: 6F1.612.224421|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    2SERIES_OIL_P_REGULATOR_P: 0
+  response: 612F1056244210000
+- expected_values:
+    2SERIES_OIL_P_REGULATOR_P: 0.00049
+  response: 612F1056244210010
+- expected_values:
+    2SERIES_OIL_P_REGULATOR_P: 0.00153
+  response: 612F1056244210032
+- expected_values:
+    2SERIES_OIL_P_REGULATOR_P: -0.13443
+  response: 612F105624421EECB
+- expected_values:
+    2SERIES_OIL_P_REGULATOR_P: -0.01032
+  response: 612F105624421FEAE
+- expected_values:
+    2SERIES_OIL_P_REGULATOR_P: -0.00037
+  response: 612F105624421FFF4
+- expected_values:
+    2SERIES_OIL_P_REGULATOR_P: -0.00024
+  response: 612F105624421FFF8

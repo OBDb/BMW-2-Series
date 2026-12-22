@@ -1,0 +1,14 @@
+command_id: 6F1.612.224AEC|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    2SERIES_ENG_T_98_112_DEGREES: 0
+  response: 612F105624AEC0000
+- expected_values:
+    2SERIES_ENG_T_98_112_DEGREES: 84.78851
+  response: 612F105624AECD90F
+- expected_values:
+    2SERIES_ENG_T_98_112_DEGREES: 84.79004
+  response: 612F105624AECD910
+- expected_values:
+    2SERIES_ENG_T_98_112_DEGREES: 84.79156
+  response: 612F105624AECD911

@@ -1,0 +1,11 @@
+command_id: 6F1.612.225956|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    2SERIES_P_DIFF_EJECTOR_PMP: -0.27734
+  response: 612F105625956FFB9
+- expected_values:
+    2SERIES_P_DIFF_EJECTOR_PMP: -0.25781
+  response: 612F105625956FFBE
+- expected_values:
+    2SERIES_P_DIFF_EJECTOR_PMP: -0.25391
+  response: 612F105625956FFBF

@@ -1,0 +1,17 @@
+command_id: 6F1.612.2259D4|e=12,fc=1
+test_cases:
+- expected_values:
+    2SERIES_IAT_PRE_THROTTLE: 63.09375
+  response: 612F1056259D43804
+- expected_values:
+    2SERIES_IAT_PRE_THROTTLE: 67.99219
+  response: 612F1056259D438D5
+- expected_values:
+    2SERIES_IAT_PRE_THROTTLE: 68.78906
+  response: 612F1056259D438F7
+- expected_values:
+    2SERIES_IAT_PRE_THROTTLE: 69.30469
+  response: 612F1056259D4390D
+- expected_values:
+    2SERIES_IAT_PRE_THROTTLE: 69.79688
+  response: 612F1056259D43922

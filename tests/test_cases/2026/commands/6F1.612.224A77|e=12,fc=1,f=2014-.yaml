@@ -1,0 +1,20 @@
+command_id: 6F1.612.224A77|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    2SERIES_OUTPUT_DUTY_TANK: 0
+  response: 612F105624A770000
+- expected_values:
+    2SERIES_OUTPUT_DUTY_TANK: 15.6723
+  response: 612F105624A77281F
+- expected_values:
+    2SERIES_OUTPUT_DUTY_TANK: 51.14136
+  response: 612F105624A7782EC
+- expected_values:
+    2SERIES_OUTPUT_DUTY_TANK: 57.4646
+  response: 612F105624A77931C
+- expected_values:
+    2SERIES_OUTPUT_DUTY_TANK: 57.54547
+  response: 612F105624A779351
+- expected_values:
+    2SERIES_OUTPUT_DUTY_TANK: 57.73468
+  response: 612F105624A7793CD

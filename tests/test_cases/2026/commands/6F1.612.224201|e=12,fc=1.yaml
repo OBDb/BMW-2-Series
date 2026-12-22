@@ -1,0 +1,26 @@
+command_id: 6F1.612.224201|e=12,fc=1
+test_cases:
+- expected_values:
+    2SERIES_BARO: 101.53125
+  response: 612F1056242016588
+- expected_values:
+    2SERIES_BARO: 101.54297
+  response: 612F105624201658B
+- expected_values:
+    2SERIES_BARO: 101.54688
+  response: 612F105624201658C
+- expected_values:
+    2SERIES_BARO: 101.55078
+  response: 612F105624201658D
+- expected_values:
+    2SERIES_BARO: 101.55859
+  response: 612F105624201658F
+- expected_values:
+    2SERIES_BARO: 101.5625
+  response: 612F1056242016590
+- expected_values:
+    2SERIES_BARO: 101.57031
+  response: 612F1056242016592
+- expected_values:
+    2SERIES_BARO: 101.57422
+  response: 612F1056242016593

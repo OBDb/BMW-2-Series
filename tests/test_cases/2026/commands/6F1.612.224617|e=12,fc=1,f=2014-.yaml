@@ -1,0 +1,20 @@
+command_id: 6F1.612.224617|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    2SERIES_ACCEPTED_GEN_TQ: 13.9
+  response: 612F105624617008B
+- expected_values:
+    2SERIES_ACCEPTED_GEN_TQ: 59
+  response: 612F105624617024E
+- expected_values:
+    2SERIES_ACCEPTED_GEN_TQ: 100.9
+  response: 612F10562461703F1
+- expected_values:
+    2SERIES_ACCEPTED_GEN_TQ: 107.4
+  response: 612F1056246170432
+- expected_values:
+    2SERIES_ACCEPTED_GEN_TQ: 108.4
+  response: 612F105624617043C
+- expected_values:
+    2SERIES_ACCEPTED_GEN_TQ: 110.6
+  response: 612F1056246170452

@@ -1,0 +1,14 @@
+command_id: 6F1.612.225950|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    2SERIES_ACT_POWER_CONS: 0
+  response: 612F10462595037
+- expected_values:
+    2SERIES_ACT_POWER_CONS: 8
+  response: 612F1046259503F
+- expected_values:
+    2SERIES_ACT_POWER_CONS: 9
+  response: 612F10462595040
+- expected_values:
+    2SERIES_ACT_POWER_CONS: 11
+  response: 612F10462595042

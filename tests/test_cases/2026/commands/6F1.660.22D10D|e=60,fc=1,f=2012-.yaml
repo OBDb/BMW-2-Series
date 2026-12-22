@@ -1,0 +1,8 @@
+command_id: 6F1.660.22D10D|e=60,fc=1,f=2012-
+test_cases:
+- expected_values:
+    2SERIES_ODO: 19143
+    2SERIES_ODO_ALT: 19143
+  response: |-
+    660F1100B62D10D0000
+    660F1214AC700004AC7

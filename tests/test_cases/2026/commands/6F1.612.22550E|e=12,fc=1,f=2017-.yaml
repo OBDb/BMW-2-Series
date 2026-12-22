@@ -1,0 +1,17 @@
+command_id: 6F1.612.22550E|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    2SERIES_INJ_CNT_CURRENT: 52383866
+  response: |-
+    612F1100762550E031F
+    612F121507AFFFFFFFF
+- expected_values:
+    2SERIES_INJ_CNT_CURRENT: 52385969
+  response: |-
+    612F1100762550E031F
+    612F12158B1FFFFFFFF
+- expected_values:
+    2SERIES_INJ_CNT_CURRENT: 52392699
+  response: |-
+    612F1100762550E031F
+    612F12172FBFFFFFFFF

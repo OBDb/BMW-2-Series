@@ -1,0 +1,26 @@
+command_id: 6F1.612.224525|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    2SERIES_HOMOGENEOUS_FUEL_TGT_3: 0
+  response: 612F1056245250000
+- expected_values:
+    2SERIES_HOMOGENEOUS_FUEL_TGT_3: 9.00635
+  response: 612F10562452501A9
+- expected_values:
+    2SERIES_HOMOGENEOUS_FUEL_TGT_3: 9.30303
+  response: 612F10562452501B7
+- expected_values:
+    2SERIES_HOMOGENEOUS_FUEL_TGT_3: 9.51494
+  response: 612F10562452501C1
+- expected_values:
+    2SERIES_HOMOGENEOUS_FUEL_TGT_3: 9.76924
+  response: 612F10562452501CD
+- expected_values:
+    2SERIES_HOMOGENEOUS_FUEL_TGT_3: 11.42217
+  response: 612F105624525021B
+- expected_values:
+    2SERIES_HOMOGENEOUS_FUEL_TGT_3: 19.43252
+  response: 612F1056245250395
+- expected_values:
+    2SERIES_HOMOGENEOUS_FUEL_TGT_3: 1388
+  response: 612F105624525FFFF

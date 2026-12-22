@@ -1,0 +1,23 @@
+command_id: 6F1.612.224AD5|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    2SERIES_FUEL_T: 39.75
+  response: 612F104624AD575
+- expected_values:
+    2SERIES_FUEL_T: 45
+  response: 612F104624AD57C
+- expected_values:
+    2SERIES_FUEL_T: 61.5
+  response: 612F104624AD592
+- expected_values:
+    2SERIES_FUEL_T: 66
+  response: 612F104624AD598
+- expected_values:
+    2SERIES_FUEL_T: 68.25
+  response: 612F104624AD59B
+- expected_values:
+    2SERIES_FUEL_T: 71.25
+  response: 612F104624AD59F
+- expected_values:
+    2SERIES_FUEL_T: 73.5
+  response: 612F104624AD5A2

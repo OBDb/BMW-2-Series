@@ -1,0 +1,17 @@
+command_id: 6F1.612.2256D7|e=12,fc=1
+test_cases:
+- expected_values:
+    2SERIES_FRP: 133.56
+  response: 612F1056256D71A16
+- expected_values:
+    2SERIES_FRP: 135.38
+  response: 612F1056256D71A71
+- expected_values:
+    2SERIES_FRP: 136.06
+  response: 612F1056256D71A93
+- expected_values:
+    2SERIES_FRP: 136.28
+  response: 612F1056256D71A9E
+- expected_values:
+    2SERIES_FRP: 199.9
+  response: 612F1056256D7270B

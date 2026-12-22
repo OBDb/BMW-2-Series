@@ -1,0 +1,17 @@
+command_id: 6F1.612.2257C1|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    2SERIES_BOOST_P_SENS_AVG: 162.375
+  response: 612F1056257C132BE
+- expected_values:
+    2SERIES_BOOST_P_SENS_AVG: 163.1
+  response: 612F1056257C132F8
+- expected_values:
+    2SERIES_BOOST_P_SENS_AVG: 163.1125
+  response: 612F1056257C132F9
+- expected_values:
+    2SERIES_BOOST_P_SENS_AVG: 163.125
+  response: 612F1056257C132FA
+- expected_values:
+    2SERIES_BOOST_P_SENS_AVG: 163.3
+  response: 612F1056257C13308

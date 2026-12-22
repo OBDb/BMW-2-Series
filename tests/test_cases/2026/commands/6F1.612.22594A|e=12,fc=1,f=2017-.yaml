@@ -1,0 +1,11 @@
+command_id: 6F1.612.22594A|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    2SERIES_FUEL_TANK_LEVEL: 17
+  response: 612F10462594A22
+- expected_values:
+    2SERIES_FUEL_TANK_LEVEL: 18.5
+  response: 612F10462594A25
+- expected_values:
+    2SERIES_FUEL_TANK_LEVEL: 19.5
+  response: 612F10462594A27
