@@ -1,0 +1,14 @@
+command_id: 6F1.612.226518|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    2SERIES_ELEC_FAN_TGT: 0
+  response: 612F1056265180000
+- expected_values:
+    2SERIES_ELEC_FAN_TGT: 54.68
+  response: 612F105626518155C
+- expected_values:
+    2SERIES_ELEC_FAN_TGT: 57.42
+  response: 612F105626518166E
+- expected_values:
+    2SERIES_ELEC_FAN_TGT: 62.5
+  response: 612F105626518186A

@@ -1,0 +1,14 @@
+command_id: 6F1.612.2257AE|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    2SERIES_TGT_SPD_ELEC_FAN: 0
+  response: 612F1056257AE0000
+- expected_values:
+    2SERIES_TGT_SPD_ELEC_FAN: 51.95312
+  response: 612F1056257AE8500
+- expected_values:
+    2SERIES_TGT_SPD_ELEC_FAN: 54.6875
+  response: 612F1056257AE8C00
+- expected_values:
+    2SERIES_TGT_SPD_ELEC_FAN: 57.42188
+  response: 612F1056257AE9300

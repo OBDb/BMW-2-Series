@@ -1,0 +1,17 @@
+command_id: 6F1.612.22551A|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    2SERIES_MODEL_CALC_MAX_IAT: -273.14
+  response: 612F10562551A0000
+- expected_values:
+    2SERIES_MODEL_CALC_MAX_IAT: 97.86
+  response: 612F10562551A0E7E
+- expected_values:
+    2SERIES_MODEL_CALC_MAX_IAT: 98.06
+  response: 612F10562551A0E80
+- expected_values:
+    2SERIES_MODEL_CALC_MAX_IAT: 98.56
+  response: 612F10562551A0E85
+- expected_values:
+    2SERIES_MODEL_CALC_MAX_IAT: 98.66
+  response: 612F10562551A0E86

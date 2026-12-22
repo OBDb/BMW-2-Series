@@ -1,0 +1,20 @@
+command_id: 6F1.612.225421|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    2SERIES_V_REQUIREMENT_12V: 12.2
+  response: 612F1056254212FA8
+- expected_values:
+    2SERIES_V_REQUIREMENT_12V: 12.847
+  response: 612F105625421322F
+- expected_values:
+    2SERIES_V_REQUIREMENT_12V: 12.895
+  response: 612F105625421325F
+- expected_values:
+    2SERIES_V_REQUIREMENT_12V: 12.898
+  response: 612F1056254213262
+- expected_values:
+    2SERIES_V_REQUIREMENT_12V: 12.899
+  response: 612F1056254213263
+- expected_values:
+    2SERIES_V_REQUIREMENT_12V: 12.902
+  response: 612F1056254213266

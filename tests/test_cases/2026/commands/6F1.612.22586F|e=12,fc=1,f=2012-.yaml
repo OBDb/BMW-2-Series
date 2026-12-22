@@ -1,0 +1,14 @@
+command_id: 6F1.612.22586F|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    2SERIES_EOP: 1.081
+  response: 612F10562586F0439
+- expected_values:
+    2SERIES_EOP: 2.509
+  response: 612F10562586F09CD
+- expected_values:
+    2SERIES_EOP: 2.533
+  response: 612F10562586F09E5
+- expected_values:
+    2SERIES_EOP: 2.558
+  response: 612F10562586F09FE

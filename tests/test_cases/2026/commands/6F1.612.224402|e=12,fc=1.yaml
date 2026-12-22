@@ -1,0 +1,14 @@
+command_id: 6F1.612.224402|e=12,fc=1
+test_cases:
+- expected_values:
+    2SERIES_EOT_6F1: 101
+  response: 612F10562440200CA
+- expected_values:
+    2SERIES_EOT_6F1: 102
+  response: 612F10562440200CC
+- expected_values:
+    2SERIES_EOT_6F1: 102.5
+  response: 612F10562440200CD
+- expected_values:
+    2SERIES_EOT_6F1: 103
+  response: 612F10562440200CE

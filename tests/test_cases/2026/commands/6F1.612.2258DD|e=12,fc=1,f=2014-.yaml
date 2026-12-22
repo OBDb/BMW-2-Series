@@ -1,0 +1,14 @@
+command_id: 6F1.612.2258DD|e=12,fc=1,f=2014-
+test_cases:
+- expected_values:
+    2SERIES_BOOST_P_RAW: 101.09375
+  response: 612F1056258DD328C
+- expected_values:
+    2SERIES_BOOST_P_RAW: 101.52344
+  response: 612F1056258DD32C3
+- expected_values:
+    2SERIES_BOOST_P_RAW: 101.53125
+  response: 612F1056258DD32C4
+- expected_values:
+    2SERIES_BOOST_P_RAW: 101.65625
+  response: 612F1056258DD32D4

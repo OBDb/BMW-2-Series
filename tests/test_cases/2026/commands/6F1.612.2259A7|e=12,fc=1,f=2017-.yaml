@@ -1,0 +1,17 @@
+command_id: 6F1.612.2259A7|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    2SERIES_TERMINAL_V: 12.701
+  response: 612F1056259A7319D
+- expected_values:
+    2SERIES_TERMINAL_V: 12.722
+  response: 612F1056259A731B2
+- expected_values:
+    2SERIES_TERMINAL_V: 12.723
+  response: 612F1056259A731B3
+- expected_values:
+    2SERIES_TERMINAL_V: 12.728
+  response: 612F1056259A731B8
+- expected_values:
+    2SERIES_TERMINAL_V: 12.733
+  response: 612F1056259A731BD

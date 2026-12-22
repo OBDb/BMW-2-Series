@@ -1,0 +1,17 @@
+command_id: 6F1.612.22582F|e=12,fc=1
+test_cases:
+- expected_values:
+    2SERIES_CAT_T: 112.75
+  response: 612F10562582F0F13
+- expected_values:
+    2SERIES_CAT_T: 296.05
+  response: 612F10562582F163C
+- expected_values:
+    2SERIES_CAT_T: 360.75
+  response: 612F10562582F18C3
+- expected_values:
+    2SERIES_CAT_T: 385.45
+  response: 612F10562582F19BA
+- expected_values:
+    2SERIES_CAT_T: 389.65
+  response: 612F10562582F19E4

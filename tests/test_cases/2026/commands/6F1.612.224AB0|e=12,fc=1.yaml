@@ -1,0 +1,14 @@
+command_id: 6F1.612.224AB0|e=12,fc=1
+test_cases:
+- expected_values:
+    2SERIES_BOOST_P_SET: 0
+  response: 612F105624AB00000
+- expected_values:
+    2SERIES_BOOST_P_SET: 101.53516
+  response: 612F105624AB06589
+- expected_values:
+    2SERIES_BOOST_P_SET: 101.54688
+  response: 612F105624AB0658C
+- expected_values:
+    2SERIES_BOOST_P_SET: 103.28516
+  response: 612F105624AB06749
