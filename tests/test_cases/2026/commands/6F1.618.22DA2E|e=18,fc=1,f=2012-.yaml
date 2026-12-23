@@ -7,6 +7,9 @@ test_cases:
     2SERIES_GEAR_SHIFT: PARK
   response: 618F10562DA2E00FF
 - expected_values:
+    2SERIES_GEAR_SHIFT: REVERSE
+  response: 618F10562DA2E0101
+- expected_values:
     2SERIES_GEAR: DRIVE
     2SERIES_GEAR_SHIFT: DRIVE
   response: 618F10562DA2E0303
@@ -18,3 +21,7 @@ test_cases:
     2SERIES_GEAR: DRIVE
     2SERIES_GEAR_SHIFT: DRIVE
   response: 618F10562DA2E0503
+- expected_values:
+    2SERIES_GEAR: DRIVE
+    2SERIES_GEAR_SHIFT: DRIVE
+  response: 618F10562DA2E0703
