@@ -4,8 +4,23 @@ test_cases:
     2SERIES_MASS_FLOW_TANK: 0
   response: 612F10562584D0000
 - expected_values:
+    2SERIES_MASS_FLOW_TANK: 0.03984
+  response: 612F10562584D0066
+- expected_values:
     2SERIES_MASS_FLOW_TANK: 0.51914
   response: 612F10562584D0531
 - expected_values:
+    2SERIES_MASS_FLOW_TANK: 0.74531
+  response: 612F10562584D0774
+- expected_values:
     2SERIES_MASS_FLOW_TANK: 0.95039
   response: 612F10562584D0981
+- expected_values:
+    2SERIES_MASS_FLOW_TANK: 0.97539
+  response: 612F10562584D09C1
+- expected_values:
+    2SERIES_MASS_FLOW_TANK: 0.97852
+  response: 612F10562584D09C9
+- expected_values:
+    2SERIES_MASS_FLOW_TANK: 1.35508
+  response: 612F10562584D0D8D

@@ -4,14 +4,29 @@ test_cases:
     2SERIES_FRP: 133.56
   response: 612F1056256D71A16
 - expected_values:
+    2SERIES_FRP: 134.12
+  response: 612F1056256D71A32
+- expected_values:
+    2SERIES_FRP: 135.14
+  response: 612F1056256D71A65
+- expected_values:
     2SERIES_FRP: 135.38
   response: 612F1056256D71A71
+- expected_values:
+    2SERIES_FRP: 135.6
+  response: 612F1056256D71A7C
 - expected_values:
     2SERIES_FRP: 136.06
   response: 612F1056256D71A93
 - expected_values:
     2SERIES_FRP: 136.28
   response: 612F1056256D71A9E
+- expected_values:
+    2SERIES_FRP: 137.64
+  response: 612F1056256D71AE2
+- expected_values:
+    2SERIES_FRP: 181.08
+  response: 612F1056256D7235E
 - expected_values:
     2SERIES_FRP: 199.9
   response: 612F1056256D7270B

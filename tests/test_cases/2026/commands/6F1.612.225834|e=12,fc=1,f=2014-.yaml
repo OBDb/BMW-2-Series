@@ -4,5 +4,11 @@ test_cases:
     2SERIES_AMBIENT_P_SENS: 101.51562
   response: 612F1056258346584
 - expected_values:
+    2SERIES_AMBIENT_P_SENS: 101.53516
+  response: 612F1056258346589
+- expected_values:
     2SERIES_AMBIENT_P_SENS: 101.55469
   response: 612F105625834658E
+- expected_values:
+    2SERIES_AMBIENT_P_SENS: 101.57422
+  response: 612F1056258346593

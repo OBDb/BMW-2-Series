@@ -4,6 +4,9 @@ test_cases:
     2SERIES_COORDINATED_TQ: 0
   response: 612F1056258DA0000
 - expected_values:
+    2SERIES_COORDINATED_TQ: 0.01526
+  response: 612F1056258DA000A
+- expected_values:
     2SERIES_COORDINATED_TQ: 7.01447
   response: 612F1056258DA11F5
 - expected_values:
@@ -13,5 +16,17 @@ test_cases:
     2SERIES_COORDINATED_TQ: 7.5882
   response: 612F1056258DA136D
 - expected_values:
+    2SERIES_COORDINATED_TQ: 8.06427
+  response: 612F1056258DA14A5
+- expected_values:
+    2SERIES_COORDINATED_TQ: 8.14514
+  response: 612F1056258DA14DA
+- expected_values:
     2SERIES_COORDINATED_TQ: 12.32452
   response: 612F1056258DA1F8D
+- expected_values:
+    2SERIES_COORDINATED_TQ: 13.39111
+  response: 612F1056258DA2248
+- expected_values:
+    2SERIES_COORDINATED_TQ: 34.05914
+  response: 612F1056258DA5731

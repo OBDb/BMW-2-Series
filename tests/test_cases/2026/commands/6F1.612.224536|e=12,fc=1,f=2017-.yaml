@@ -4,8 +4,20 @@ test_cases:
     2SERIES_BOOST_P_CTRL_DIFF_1: 0
   response: 612F1056245360000
 - expected_values:
+    2SERIES_BOOST_P_CTRL_DIFF_1: 1.175
+  response: 612F105624536005E
+- expected_values:
+    2SERIES_BOOST_P_CTRL_DIFF_1: -9.0625
+  response: 612F105624536FD2B
+- expected_values:
+    2SERIES_BOOST_P_CTRL_DIFF_1: -2.5625
+  response: 612F105624536FF33
+- expected_values:
     2SERIES_BOOST_P_CTRL_DIFF_1: -1.5375
   response: 612F105624536FF85
+- expected_values:
+    2SERIES_BOOST_P_CTRL_DIFF_1: -1.225
+  response: 612F105624536FF9E
 - expected_values:
     2SERIES_BOOST_P_CTRL_DIFF_1: -0.4
   response: 612F105624536FFE0

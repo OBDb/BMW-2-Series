@@ -4,17 +4,8 @@ test_cases:
     2SERIES_T_DIFF_RESPECTIVE: 0
   response: 612F1056256160000
 - expected_values:
-    2SERIES_T_DIFF_RESPECTIVE: -3.46
-  response: 612F105625616FEA6
-- expected_values:
     2SERIES_T_DIFF_RESPECTIVE: -2.69
   response: 612F105625616FEF3
 - expected_values:
     2SERIES_T_DIFF_RESPECTIVE: -2.16
   response: 612F105625616FF28
-- expected_values:
-    2SERIES_T_DIFF_RESPECTIVE: -1.49
-  response: 612F105625616FF6B
-- expected_values:
-    2SERIES_T_DIFF_RESPECTIVE: -1.09
-  response: 612F105625616FF93

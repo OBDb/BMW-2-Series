@@ -7,6 +7,9 @@ test_cases:
     2SERIES_LAMBDA_2: 0.98438
   response: 612F10562582C0FC0
 - expected_values:
+    2SERIES_LAMBDA_2: 0.98535
+  response: 612F10562582C0FC4
+- expected_values:
     2SERIES_LAMBDA_2: 0.98999
   response: 612F10562582C0FD7
 - expected_values:
@@ -15,3 +18,12 @@ test_cases:
 - expected_values:
     2SERIES_LAMBDA_2: 1.00122
   response: 612F10562582C1005
+- expected_values:
+    2SERIES_LAMBDA_2: 1.00415
+  response: 612F10562582C1011
+- expected_values:
+    2SERIES_LAMBDA_2: 1.02271
+  response: 612F10562582C105D
+- expected_values:
+    2SERIES_LAMBDA_2: 4.35278
+  response: 612F10562582C45A5

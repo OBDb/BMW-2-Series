@@ -7,5 +7,14 @@ test_cases:
     2SERIES_TGT_RAIL_P_CTRL_56C1: 135.04
   response: 612F1056256C11A60
 - expected_values:
+    2SERIES_TGT_RAIL_P_CTRL_56C1: 135.06
+  response: 612F1056256C11A61
+- expected_values:
+    2SERIES_TGT_RAIL_P_CTRL_56C1: 135.08
+  response: 612F1056256C11A62
+- expected_values:
+    2SERIES_TGT_RAIL_P_CTRL_56C1: 186.76
+  response: 612F1056256C1247A
+- expected_values:
     2SERIES_TGT_RAIL_P_CTRL_56C1: 200.4
   response: 612F1056256C12724

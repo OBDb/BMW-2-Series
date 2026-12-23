@@ -4,6 +4,21 @@ test_cases:
     2SERIES_INT_CAM_ADJUSTER_1: 0
   response: 612F1056257FB0000
 - expected_values:
+    2SERIES_INT_CAM_ADJUSTER_1: 35.84595
+  response: 612F1056257FB2DE2
+- expected_values:
+    2SERIES_INT_CAM_ADJUSTER_1: 36.45325
+  response: 612F1056257FB2EA9
+- expected_values:
+    2SERIES_INT_CAM_ADJUSTER_1: 37.81433
+  response: 612F1056257FB3067
+- expected_values:
+    2SERIES_INT_CAM_ADJUSTER_1: 38.74817
+  response: 612F1056257FB3199
+- expected_values:
+    2SERIES_INT_CAM_ADJUSTER_1: 43.85071
+  response: 612F1056257FB3821
+- expected_values:
     2SERIES_INT_CAM_ADJUSTER_1: 47.08557
   response: 612F1056257FB3C45
 - expected_values:

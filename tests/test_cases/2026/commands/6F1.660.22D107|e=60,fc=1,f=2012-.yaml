@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     2SERIES_VSS: 0
   response: 660F10562D1070000
+- expected_values:
+    2SERIES_VSS: 1.1
+  response: 660F10562D107000B
+- expected_values:
+    2SERIES_VSS: 17.9
+  response: 660F10562D10700B3
+- expected_values:
+    2SERIES_VSS: 29.5
+  response: 660F10562D1070127

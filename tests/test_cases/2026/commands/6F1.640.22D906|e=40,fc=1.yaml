@@ -5,6 +5,14 @@ test_cases:
     2SERIES_AC_COMP_STAT: 0
   response: 640F10662D906000000
 - expected_values:
+    2SERIES_AC_COMP_PWM: 47
+    2SERIES_AC_COMP_STAT: 1
+  response: 640F10662D90600012F
+- expected_values:
     2SERIES_AC_COMP_PWM: 53
     2SERIES_AC_COMP_STAT: 1
   response: 640F10662D906000135
+- expected_values:
+    2SERIES_AC_COMP_PWM: 61
+    2SERIES_AC_COMP_STAT: 1
+  response: 640F10662D90600013D

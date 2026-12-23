@@ -4,6 +4,9 @@ test_cases:
     2SERIES_OUTPUT_DUTY_TANK: 0
   response: 612F105624A770000
 - expected_values:
+    2SERIES_OUTPUT_DUTY_TANK: 7.00836
+  response: 612F105624A7711F1
+- expected_values:
     2SERIES_OUTPUT_DUTY_TANK: 15.6723
   response: 612F105624A77281F
 - expected_values:
@@ -18,3 +21,12 @@ test_cases:
 - expected_values:
     2SERIES_OUTPUT_DUTY_TANK: 57.73468
   response: 612F105624A7793CD
+- expected_values:
+    2SERIES_OUTPUT_DUTY_TANK: 69.90967
+  response: 612F105624A77B2F8
+- expected_values:
+    2SERIES_OUTPUT_DUTY_TANK: 84.19495
+  response: 612F105624A77D78A
+- expected_values:
+    2SERIES_OUTPUT_DUTY_TANK: 99.32709
+  response: 612F105624A77FE47

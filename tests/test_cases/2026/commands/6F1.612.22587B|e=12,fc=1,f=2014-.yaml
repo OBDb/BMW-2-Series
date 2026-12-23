@@ -4,6 +4,12 @@ test_cases:
     2SERIES_VARIABLE_VLV_TIM_TGT: 0
   response: 612F10562587B0000
 - expected_values:
+    2SERIES_VARIABLE_VLV_TIM_TGT: 2.45972
+  response: 612F10562587B0193
+- expected_values:
+    2SERIES_VARIABLE_VLV_TIM_TGT: 4.76685
+  response: 612F10562587B030D
+- expected_values:
     2SERIES_VARIABLE_VLV_TIM_TGT: 7.37915
   response: 612F10562587B04B9
 - expected_values:
@@ -15,3 +21,9 @@ test_cases:
 - expected_values:
     2SERIES_VARIABLE_VLV_TIM_TGT: 16.45508
   response: 612F10562587B0A88
+- expected_values:
+    2SERIES_VARIABLE_VLV_TIM_TGT: 28.75366
+  response: 612F10562587B1267
+- expected_values:
+    2SERIES_VARIABLE_VLV_TIM_TGT: -47.99805
+  response: 612F10562587BE148

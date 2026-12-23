@@ -7,5 +7,8 @@ test_cases:
     2SERIES_MULTIPLICATIVE: 1.00858
   response: 612F105624A9D8118
 - expected_values:
+    2SERIES_MULTIPLICATIVE: 1.01285
+  response: 612F105624A9D81A4
+- expected_values:
     2SERIES_MULTIPLICATIVE: 1.02011
   response: 612F105624A9D8292

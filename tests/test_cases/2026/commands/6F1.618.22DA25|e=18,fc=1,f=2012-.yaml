@@ -1,6 +1,12 @@
 command_id: 6F1.618.22DA25|e=18,fc=1,f=2012-
 test_cases:
 - expected_values:
+    2SERIES_EOT: 66
+  response: 618F10562DA250072
+- expected_values:
+    2SERIES_EOT: 78
+  response: 618F10562DA25007E
+- expected_values:
     2SERIES_EOT: 103
   response: 618F10562DA250097
 - expected_values:

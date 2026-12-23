@@ -4,5 +4,8 @@ test_cases:
     2SERIES_SHUTDOWN_TIME_REL: 0
   response: 612F1056258A70000
 - expected_values:
+    2SERIES_SHUTDOWN_TIME_REL: 214
+  response: 612F1056258A700D6
+- expected_values:
     2SERIES_SHUTDOWN_TIME_REL: 65535
   response: 612F1056258A7FFFF

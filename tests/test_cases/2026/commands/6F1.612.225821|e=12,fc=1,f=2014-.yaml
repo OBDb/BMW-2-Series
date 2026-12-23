@@ -1,5 +1,17 @@
 command_id: 6F1.612.225821|e=12,fc=1,f=2014-
 test_cases:
 - expected_values:
+    2SERIES_CTRL_UNIT_T: 52.5
+  response: 612F10462582186
+- expected_values:
+    2SERIES_CTRL_UNIT_T: 54
+  response: 612F10462582188
+- expected_values:
+    2SERIES_CTRL_UNIT_T: 54.75
+  response: 612F10462582189
+- expected_values:
+    2SERIES_CTRL_UNIT_T: 56.25
+  response: 612F1046258218B
+- expected_values:
     2SERIES_CTRL_UNIT_T: 72
   response: 612F104625821A0

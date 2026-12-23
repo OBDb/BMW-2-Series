@@ -15,3 +15,8 @@ test_cases:
   response: |-
     612F1100762550E031F
     612F12172FBFFFFFFFF
+- expected_values:
+    2SERIES_INJ_CNT_CURRENT: 52396787
+  response: |-
+    612F1100762550E031F
+    612F12182F3FFFFFFFF

@@ -4,6 +4,21 @@ test_cases:
     2SERIES_MODEL_CALC_MAX_IAT: -273.14
   response: 612F10562551A0000
 - expected_values:
+    2SERIES_MODEL_CALC_MAX_IAT: 76.56
+  response: 612F10562551A0DA9
+- expected_values:
+    2SERIES_MODEL_CALC_MAX_IAT: 79.06
+  response: 612F10562551A0DC2
+- expected_values:
+    2SERIES_MODEL_CALC_MAX_IAT: 80.16
+  response: 612F10562551A0DCD
+- expected_values:
+    2SERIES_MODEL_CALC_MAX_IAT: 80.66
+  response: 612F10562551A0DD2
+- expected_values:
+    2SERIES_MODEL_CALC_MAX_IAT: 85.96
+  response: 612F10562551A0E07
+- expected_values:
     2SERIES_MODEL_CALC_MAX_IAT: 97.86
   response: 612F10562551A0E7E
 - expected_values:

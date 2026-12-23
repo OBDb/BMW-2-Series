@@ -4,6 +4,18 @@ test_cases:
     2SERIES_ACT_SPD_12: 0
   response: 612F10462594F00
 - expected_values:
+    2SERIES_ACT_SPD_12: 1220
+  response: 612F10462594F3D
+- expected_values:
+    2SERIES_ACT_SPD_12: 1360
+  response: 612F10462594F44
+- expected_values:
+    2SERIES_ACT_SPD_12: 1500
+  response: 612F10462594F4B
+- expected_values:
+    2SERIES_ACT_SPD_12: 1540
+  response: 612F10462594F4D
+- expected_values:
     2SERIES_ACT_SPD_12: 1580
   response: 612F10462594F4F
 - expected_values:

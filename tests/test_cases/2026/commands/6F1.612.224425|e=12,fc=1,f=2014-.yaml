@@ -4,6 +4,21 @@ test_cases:
     2SERIES_OIL_SUMP_T: 0
   response: 612F1056244250000
 - expected_values:
+    2SERIES_OIL_SUMP_T: 52
+  response: 612F1056244250208
+- expected_values:
+    2SERIES_OIL_SUMP_T: 56
+  response: 612F1056244250230
+- expected_values:
+    2SERIES_OIL_SUMP_T: 60
+  response: 612F1056244250258
+- expected_values:
+    2SERIES_OIL_SUMP_T: 63
+  response: 612F1056244250276
+- expected_values:
+    2SERIES_OIL_SUMP_T: 64
+  response: 612F1056244250280
+- expected_values:
     2SERIES_OIL_SUMP_T: 91
   response: 612F105624425038E
 - expected_values:

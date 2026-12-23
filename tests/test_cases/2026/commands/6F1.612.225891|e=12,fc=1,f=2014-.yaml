@@ -10,8 +10,20 @@ test_cases:
     2SERIES_CLU_MOTOR_TQ_ACT: 3
   response: 612F1056258910006
 - expected_values:
+    2SERIES_CLU_MOTOR_TQ_ACT: 74
+  response: 612F1056258910094
+- expected_values:
+    2SERIES_CLU_MOTOR_TQ_ACT: 89.5
+  response: 612F10562589100B3
+- expected_values:
+    2SERIES_CLU_MOTOR_TQ_ACT: -51.5
+  response: 612F105625891FF99
+- expected_values:
     2SERIES_CLU_MOTOR_TQ_ACT: -3
   response: 612F105625891FFFA
 - expected_values:
     2SERIES_CLU_MOTOR_TQ_ACT: -1
   response: 612F105625891FFFE
+- expected_values:
+    2SERIES_CLU_MOTOR_TQ_ACT: -0.5
+  response: 612F105625891FFFF

@@ -4,8 +4,14 @@ test_cases:
     2SERIES_ELEC_WASTEGATE_TGT: 0
   response: 612F1056246590000
 - expected_values:
+    2SERIES_ELEC_WASTEGATE_TGT: 3.07812
+  response: 612F1056246590C50
+- expected_values:
     2SERIES_ELEC_WASTEGATE_TGT: 5
   response: 612F1056246591400
+- expected_values:
+    2SERIES_ELEC_WASTEGATE_TGT: 5.18359
+  response: 612F10562465914BC
 - expected_values:
     2SERIES_ELEC_WASTEGATE_TGT: 15.99902
   response: 612F1056246593FFF

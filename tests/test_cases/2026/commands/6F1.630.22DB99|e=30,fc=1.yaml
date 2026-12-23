@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     2SERIES_STEER_TQ: 0.02344
   response: 630F10662DB99000300
+- expected_values:
+    2SERIES_STEER_TQ: 0.57812
+  response: 630F10662DB99004A00
+- expected_values:
+    2SERIES_STEER_TQ: -1.08594
+  response: 630F10662DB99FF7500

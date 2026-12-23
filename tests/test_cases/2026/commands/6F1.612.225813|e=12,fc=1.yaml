@@ -1,8 +1,17 @@
 command_id: 6F1.612.225813|e=12,fc=1
 test_cases:
 - expected_values:
+    2SERIES_LOAD: 11.25
+  response: 612F1046258130F
+- expected_values:
+    2SERIES_LOAD: 18.75
+  response: 612F10462581319
+- expected_values:
     2SERIES_LOAD: 20.25
   response: 612F1046258131B
+- expected_values:
+    2SERIES_LOAD: 21.75
+  response: 612F1046258131D
 - expected_values:
     2SERIES_LOAD: 22.5
   response: 612F1046258131E
@@ -10,5 +19,11 @@ test_cases:
     2SERIES_LOAD: 23.25
   response: 612F1046258131F
 - expected_values:
+    2SERIES_LOAD: 24
+  response: 612F10462581320
+- expected_values:
     2SERIES_LOAD: 38.25
   response: 612F10462581333
+- expected_values:
+    2SERIES_LOAD: 46.5
+  response: 612F1046258133E

@@ -4,26 +4,8 @@ test_cases:
     2SERIES_OIL_TEMP: 0
   response: 612F1056245060000
 - expected_values:
-    2SERIES_OIL_TEMP: 9
-  response: 612F10562450609B3
-- expected_values:
-    2SERIES_OIL_TEMP: 10
-  response: 612F1056245060A12
-- expected_values:
-    2SERIES_OIL_TEMP: 10
-  response: 612F1056245060A21
-- expected_values:
-    2SERIES_OIL_TEMP: 42
-  response: 612F1056245062AAB
-- expected_values:
-    2SERIES_OIL_TEMP: 46
-  response: 612F1056245062ECA
-- expected_values:
-    2SERIES_OIL_TEMP: 73
-  response: 612F105624506499D
+    2SERIES_OIL_TEMP: 77
+  response: 612F1056245064DD9
 - expected_values:
     2SERIES_OIL_TEMP: 111
   response: 612F1056245066F3A
-- expected_values:
-    2SERIES_OIL_TEMP: 111
-  response: 612F1056245066FC0

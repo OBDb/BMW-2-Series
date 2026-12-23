@@ -1,5 +1,11 @@
 command_id: 6F1.612.2259AE|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
+    2SERIES_INTERNAL_RES_ENERGY: 2.67
+  response: 612F1056259AE0537
+- expected_values:
     2SERIES_INTERNAL_RES_ENERGY: 2.7
   response: 612F1056259AE0546
+- expected_values:
+    2SERIES_INTERNAL_RES_ENERGY: 2.71
+  response: 612F1056259AE054B

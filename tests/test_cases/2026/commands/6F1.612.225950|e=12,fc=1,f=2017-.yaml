@@ -4,6 +4,15 @@ test_cases:
     2SERIES_ACT_POWER_CONS: 0
   response: 612F10462595037
 - expected_values:
+    2SERIES_ACT_POWER_CONS: 4
+  response: 612F1046259503B
+- expected_values:
+    2SERIES_ACT_POWER_CONS: 5
+  response: 612F1046259503C
+- expected_values:
+    2SERIES_ACT_POWER_CONS: 7
+  response: 612F1046259503E
+- expected_values:
     2SERIES_ACT_POWER_CONS: 8
   response: 612F1046259503F
 - expected_values:

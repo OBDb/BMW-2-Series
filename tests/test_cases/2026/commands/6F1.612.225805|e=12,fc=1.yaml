@@ -1,6 +1,21 @@
 command_id: 6F1.612.225805|e=12,fc=1
 test_cases:
 - expected_values:
+    2SERIES_ECT_DME: 69.35
+  response: 612F1056258050D61
+- expected_values:
+    2SERIES_ECT_DME: 75.85
+  response: 612F1056258050DA2
+- expected_values:
+    2SERIES_ECT_DME: 78.45
+  response: 612F1056258050DBC
+- expected_values:
+    2SERIES_ECT_DME: 78.75
+  response: 612F1056258050DBF
+- expected_values:
+    2SERIES_ECT_DME: 90.45
+  response: 612F1056258050E34
+- expected_values:
     2SERIES_ECT_DME: 103.55
   response: 612F1056258050EB7
 - expected_values:

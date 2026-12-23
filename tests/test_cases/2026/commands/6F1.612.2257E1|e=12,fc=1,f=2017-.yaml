@@ -1,6 +1,9 @@
 command_id: 6F1.612.2257E1|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
+    2SERIES_REL_FUEL_MASS: 11.90625
+  response: 612F1056257E100FE
+- expected_values:
     2SERIES_REL_FUEL_MASS: 18.375
   response: 612F1056257E10188
 - expected_values:
@@ -13,5 +16,17 @@ test_cases:
     2SERIES_REL_FUEL_MASS: 20.85938
   response: 612F1056257E101BD
 - expected_values:
+    2SERIES_REL_FUEL_MASS: 21.84375
+  response: 612F1056257E101D2
+- expected_values:
+    2SERIES_REL_FUEL_MASS: 22.59375
+  response: 612F1056257E101E2
+- expected_values:
+    2SERIES_REL_FUEL_MASS: 33.28125
+  response: 612F1056257E102C6
+- expected_values:
     2SERIES_REL_FUEL_MASS: 38.67188
   response: 612F1056257E10339
+- expected_values:
+    2SERIES_REL_FUEL_MASS: 39.46875
+  response: 612F1056257E1034A

@@ -7,11 +7,26 @@ test_cases:
     2SERIES_TIME_AFTER_START: 54.56
   response: 612F10562588B1550
 - expected_values:
+    2SERIES_TIME_AFTER_START: 76.32
+  response: 612F10562588B1DD0
+- expected_values:
     2SERIES_TIME_AFTER_START: 110.87
   response: 612F10562588B2B4F
+- expected_values:
+    2SERIES_TIME_AFTER_START: 130.21
+  response: 612F10562588B32DD
 - expected_values:
     2SERIES_TIME_AFTER_START: 147.53
   response: 612F10562588B39A1
 - expected_values:
+    2SERIES_TIME_AFTER_START: 177.31
+  response: 612F10562588B4543
+- expected_values:
     2SERIES_TIME_AFTER_START: 177.62
   response: 612F10562588B4562
+- expected_values:
+    2SERIES_TIME_AFTER_START: 208.78
+  response: 612F10562588B518E
+- expected_values:
+    2SERIES_TIME_AFTER_START: 563.12
+  response: 612F10562588BDBF8

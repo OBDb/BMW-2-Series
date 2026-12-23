@@ -1,20 +1,14 @@
 command_id: 6F1.612.22452E|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
-    2SERIES_ACT_INT_SPREAD: 96.1
-  response: 612F10562452E03C1
+    2SERIES_ACT_INT_SPREAD: 69.4
+  response: 612F10562452E02B6
 - expected_values:
-    2SERIES_ACT_INT_SPREAD: 96.2
-  response: 612F10562452E03C2
-- expected_values:
-    2SERIES_ACT_INT_SPREAD: 98
-  response: 612F10562452E03D4
+    2SERIES_ACT_INT_SPREAD: 86.1
+  response: 612F10562452E035D
 - expected_values:
     2SERIES_ACT_INT_SPREAD: 98.5
   response: 612F10562452E03D9
 - expected_values:
-    2SERIES_ACT_INT_SPREAD: 119.7
-  response: 612F10562452E04AD
-- expected_values:
-    2SERIES_ACT_INT_SPREAD: 122.5
-  response: 612F10562452E04C9
+    2SERIES_ACT_INT_SPREAD: 115.4
+  response: 612F10562452E0482

@@ -10,8 +10,20 @@ test_cases:
     2SERIES_IGN_ANGLE: 6
   response: 612F1046259FA08
 - expected_values:
+    2SERIES_IGN_ANGLE: 8.25
+  response: 612F1046259FA0B
+- expected_values:
+    2SERIES_IGN_ANGLE: 17.25
+  response: 612F1046259FA17
+- expected_values:
     2SERIES_IGN_ANGLE: -17.25
   response: 612F1046259FAE9
 - expected_values:
     2SERIES_IGN_ANGLE: -13.5
   response: 612F1046259FAEE
+- expected_values:
+    2SERIES_IGN_ANGLE: -7.5
+  response: 612F1046259FAF6
+- expected_values:
+    2SERIES_IGN_ANGLE: -1.5
+  response: 612F1046259FAFE

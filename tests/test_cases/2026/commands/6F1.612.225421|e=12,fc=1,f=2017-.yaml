@@ -18,3 +18,15 @@ test_cases:
 - expected_values:
     2SERIES_V_REQUIREMENT_12V: 12.902
   response: 612F1056254213266
+- expected_values:
+    2SERIES_V_REQUIREMENT_12V: 13.405
+  response: 612F105625421345D
+- expected_values:
+    2SERIES_V_REQUIREMENT_12V: 13.436
+  response: 612F105625421347C
+- expected_values:
+    2SERIES_V_REQUIREMENT_12V: 13.565
+  response: 612F10562542134FD
+- expected_values:
+    2SERIES_V_REQUIREMENT_12V: 13.7
+  response: 612F1056254213584

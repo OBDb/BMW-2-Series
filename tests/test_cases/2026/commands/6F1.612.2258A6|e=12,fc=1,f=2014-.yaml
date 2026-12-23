@@ -1,6 +1,9 @@
 command_id: 6F1.612.2258A6|e=12,fc=1,f=2014-
 test_cases:
 - expected_values:
+    2SERIES_REL_ECCENTRIC_ANG: -233.6
+  response: 612F1056258A6F6E0
+- expected_values:
     2SERIES_REL_ECCENTRIC_ANG: -226.4
   response: 612F1056258A6F728
 - expected_values:
@@ -10,8 +13,20 @@ test_cases:
     2SERIES_REL_ECCENTRIC_ANG: -224.5
   response: 612F1056258A6F73B
 - expected_values:
+    2SERIES_REL_ECCENTRIC_ANG: -220.9
+  response: 612F1056258A6F75F
+- expected_values:
+    2SERIES_REL_ECCENTRIC_ANG: -220.4
+  response: 612F1056258A6F764
+- expected_values:
     2SERIES_REL_ECCENTRIC_ANG: -208.3
   response: 612F1056258A6F7DD
+- expected_values:
+    2SERIES_REL_ECCENTRIC_ANG: -168.9
+  response: 612F1056258A6F967
+- expected_values:
+    2SERIES_REL_ECCENTRIC_ANG: -96.6
+  response: 612F1056258A6FC3A
 - expected_values:
     2SERIES_REL_ECCENTRIC_ANG: -0.9
   response: 612F1056258A6FFF7

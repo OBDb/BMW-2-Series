@@ -9,3 +9,18 @@ test_cases:
 - expected_values:
     2SERIES_ROAD_CROSS_SLOPE: -2.2
   response: 612F10562481004D4
+- expected_values:
+    2SERIES_ROAD_CROSS_SLOPE: -2.15
+  response: 612F10562481004D5
+- expected_values:
+    2SERIES_ROAD_CROSS_SLOPE: -0.45
+  response: 612F10562481004F7
+- expected_values:
+    2SERIES_ROAD_CROSS_SLOPE: -0.2
+  response: 612F10562481004FC
+- expected_values:
+    2SERIES_ROAD_CROSS_SLOPE: 0.6
+  response: 612F105624810050C
+- expected_values:
+    2SERIES_ROAD_CROSS_SLOPE: 1.75
+  response: 612F1056248100523

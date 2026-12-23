@@ -12,3 +12,12 @@ test_cases:
 - expected_values:
     2SERIES_BASIC_ELECTRICAL: 44
   response: 612F10562562D002C
+- expected_values:
+    2SERIES_BASIC_ELECTRICAL: 51
+  response: 612F10562562D0033
+- expected_values:
+    2SERIES_BASIC_ELECTRICAL: 55
+  response: 612F10562562D0037
+- expected_values:
+    2SERIES_BASIC_ELECTRICAL: 65
+  response: 612F10562562D0041

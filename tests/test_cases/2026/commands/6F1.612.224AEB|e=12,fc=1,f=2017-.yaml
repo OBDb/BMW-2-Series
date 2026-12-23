@@ -12,3 +12,15 @@ test_cases:
 - expected_values:
     2SERIES_ENG_T_BELOW_98: 15.20996
   response: 612F105624AEB26F0
+- expected_values:
+    2SERIES_ENG_T_BELOW_98: 15.21454
+  response: 612F105624AEB26F3
+- expected_values:
+    2SERIES_ENG_T_BELOW_98: 15.21759
+  response: 612F105624AEB26F5
+- expected_values:
+    2SERIES_ENG_T_BELOW_98: 15.21912
+  response: 612F105624AEB26F6
+- expected_values:
+    2SERIES_ENG_T_BELOW_98: 15.22369
+  response: 612F105624AEB26F9

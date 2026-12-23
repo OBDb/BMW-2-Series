@@ -6,3 +6,15 @@ test_cases:
   response: |-
     660F1100B62D10D0000
     660F1214AC700004AC7
+- expected_values:
+    2SERIES_ODO: 19144
+    2SERIES_ODO_ALT: 19144
+  response: |-
+    660F1100B62D10D0000
+    660F1214AC800004AC8
+- expected_values:
+    2SERIES_ODO: 19145
+    2SERIES_ODO_ALT: 19145
+  response: |-
+    660F1100B62D10D0000
+    660F1214AC900004AC9

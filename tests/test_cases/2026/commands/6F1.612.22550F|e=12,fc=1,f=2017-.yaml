@@ -5,3 +5,8 @@ test_cases:
   response: |-
     612F1100762550F0000
     612F1210000FFFFFFFF
+- expected_values:
+    2SERIES_SHUTDOWN_TIME_32_BIT: 12843
+  response: |-
+    612F1100762550F0000
+    612F121322BFFFFFFFF

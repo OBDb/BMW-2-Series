@@ -4,23 +4,8 @@ test_cases:
     2SERIES_OIL_P_REGULATOR_I: 0
   response: 612F1056244220000
 - expected_values:
-    2SERIES_OIL_P_REGULATOR_I: -0.17695
-  response: 612F105624422E95A
-- expected_values:
-    2SERIES_OIL_P_REGULATOR_I: -0.17618
-  response: 612F105624422E973
-- expected_values:
-    2SERIES_OIL_P_REGULATOR_I: -0.16764
-  response: 612F105624422EA8B
-- expected_values:
-    2SERIES_OIL_P_REGULATOR_I: -0.16236
-  response: 612F105624422EB38
-- expected_values:
     2SERIES_OIL_P_REGULATOR_I: -0.15824
   response: 612F105624422EBBF
-- expected_values:
-    2SERIES_OIL_P_REGULATOR_I: -0.13956
-  response: 612F105624422EE23
 - expected_values:
     2SERIES_OIL_P_REGULATOR_I: -0.02057
   response: 612F105624422FD5E

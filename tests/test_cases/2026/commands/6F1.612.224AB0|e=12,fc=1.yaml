@@ -10,5 +10,14 @@ test_cases:
     2SERIES_BOOST_P_SET: 101.54688
   response: 612F105624AB0658C
 - expected_values:
+    2SERIES_BOOST_P_SET: 101.5625
+  response: 612F105624AB06590
+- expected_values:
+    2SERIES_BOOST_P_SET: 101.71094
+  response: 612F105624AB065B6
+- expected_values:
     2SERIES_BOOST_P_SET: 103.28516
   response: 612F105624AB06749
+- expected_values:
+    2SERIES_BOOST_P_SET: 108.42188
+  response: 612F105624AB06C6C

@@ -1,6 +1,12 @@
 command_id: 6F1.660.22D112|e=60,fc=1,f=2012-
 test_cases:
 - expected_values:
+    2SERIES_AAT: 27
+  response: 660F10562D1128689
+- expected_values:
+    2SERIES_AAT: 28.5
+  response: 660F10562D1128989
+- expected_values:
     2SERIES_AAT: 29.5
   response: 660F10562D1128B9A
 - expected_values:

@@ -6,3 +6,18 @@ test_cases:
 - expected_values:
     2SERIES_MAX_FROZEN_SUP_V: 12.8
   response: 612F10462586D80
+- expected_values:
+    2SERIES_MAX_FROZEN_SUP_V: 12.9
+  response: 612F10462586D81
+- expected_values:
+    2SERIES_MAX_FROZEN_SUP_V: 13.2
+  response: 612F10462586D84
+- expected_values:
+    2SERIES_MAX_FROZEN_SUP_V: 13.8
+  response: 612F10462586D8A
+- expected_values:
+    2SERIES_MAX_FROZEN_SUP_V: 14.1
+  response: 612F10462586D8D
+- expected_values:
+    2SERIES_MAX_FROZEN_SUP_V: 14.2
+  response: 612F10462586D8E

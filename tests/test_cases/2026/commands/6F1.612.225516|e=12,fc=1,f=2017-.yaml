@@ -4,5 +4,20 @@ test_cases:
     2SERIES_MAX_ENG_T_REACHED: -273.14
   response: 612F1056255160000
 - expected_values:
+    2SERIES_MAX_ENG_T_REACHED: 67.06
+  response: 612F1056255160D4A
+- expected_values:
+    2SERIES_MAX_ENG_T_REACHED: 73.96
+  response: 612F1056255160D8F
+- expected_values:
+    2SERIES_MAX_ENG_T_REACHED: 78.36
+  response: 612F1056255160DBB
+- expected_values:
+    2SERIES_MAX_ENG_T_REACHED: 80.06
+  response: 612F1056255160DCC
+- expected_values:
+    2SERIES_MAX_ENG_T_REACHED: 87.96
+  response: 612F1056255160E1B
+- expected_values:
     2SERIES_MAX_ENG_T_REACHED: 106.96
   response: 612F1056255160ED9

@@ -12,3 +12,15 @@ test_cases:
 - expected_values:
     2SERIES_TIME_SINCE_LAST_REFUELING: 213
   response: 612F1056257E300D5
+- expected_values:
+    2SERIES_TIME_SINCE_LAST_REFUELING: 214
+  response: 612F1056257E300D6
+- expected_values:
+    2SERIES_TIME_SINCE_LAST_REFUELING: 215
+  response: 612F1056257E300D7
+- expected_values:
+    2SERIES_TIME_SINCE_LAST_REFUELING: 216
+  response: 612F1056257E300D8
+- expected_values:
+    2SERIES_TIME_SINCE_LAST_REFUELING: 221
+  response: 612F1056257E300DD

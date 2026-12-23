@@ -13,5 +13,17 @@ test_cases:
     2SERIES_GEN_SPD: 2123
   response: 612F1056257B5084B
 - expected_values:
+    2SERIES_GEN_SPD: 2530
+  response: 612F1056257B509E2
+- expected_values:
     2SERIES_GEN_SPD: 2846
   response: 612F1056257B50B1E
+- expected_values:
+    2SERIES_GEN_SPD: 2988
+  response: 612F1056257B50BAC
+- expected_values:
+    2SERIES_GEN_SPD: 3685
+  response: 612F1056257B50E65
+- expected_values:
+    2SERIES_GEN_SPD: 3932
+  response: 612F1056257B50F5C

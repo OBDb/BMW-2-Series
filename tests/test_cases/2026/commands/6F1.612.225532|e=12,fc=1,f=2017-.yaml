@@ -12,3 +12,18 @@ test_cases:
 - expected_values:
     2SERIES_LINEAR_ACCEL: 0.02
   response: 612F1056255320014
+- expected_values:
+    2SERIES_LINEAR_ACCEL: 0.07
+  response: 612F1056255320046
+- expected_values:
+    2SERIES_LINEAR_ACCEL: 0.166
+  response: 612F10562553200A6
+- expected_values:
+    2SERIES_LINEAR_ACCEL: 1.068
+  response: 612F105625532042C
+- expected_values:
+    2SERIES_LINEAR_ACCEL: -0.406
+  response: 612F105625532FE6A
+- expected_values:
+    2SERIES_LINEAR_ACCEL: -0.01
+  response: 612F105625532FFF6

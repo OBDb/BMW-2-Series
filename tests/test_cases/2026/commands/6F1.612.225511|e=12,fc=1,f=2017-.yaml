@@ -4,17 +4,8 @@ test_cases:
     2SERIES_AIR_MASS_FLOW: 0
   response: 612F1056255110000
 - expected_values:
-    2SERIES_AIR_MASS_FLOW: 12
-  response: 612F1056255110078
-- expected_values:
-    2SERIES_AIR_MASS_FLOW: 12.4
-  response: 612F105625511007C
-- expected_values:
-    2SERIES_AIR_MASS_FLOW: 12.7
-  response: 612F105625511007F
-- expected_values:
-    2SERIES_AIR_MASS_FLOW: 13.3
-  response: 612F1056255110085
-- expected_values:
     2SERIES_AIR_MASS_FLOW: 29.6
   response: 612F1056255110128
+- expected_values:
+    2SERIES_AIR_MASS_FLOW: 43.5
+  response: 612F10562551101B3

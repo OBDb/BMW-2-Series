@@ -13,5 +13,17 @@ test_cases:
     2SERIES_RAIL_P_SENS_V_MEAN: 1.67725
   response: 612F1056259E81578
 - expected_values:
+    2SERIES_RAIL_P_SENS_V_MEAN: 1.68945
+  response: 612F1056259E815A0
+- expected_values:
+    2SERIES_RAIL_P_SENS_V_MEAN: 2.34863
+  response: 612F1056259E81E10
+- expected_values:
     2SERIES_RAIL_P_SENS_V_MEAN: 2.38525
   response: 612F1056259E81E88
+- expected_values:
+    2SERIES_RAIL_P_SENS_V_MEAN: 2.50366
+  response: 612F1056259E8200C
+- expected_values:
+    2SERIES_RAIL_P_SENS_V_MEAN: 3.30811
+  response: 612F1056259E82A58
