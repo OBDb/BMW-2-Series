@@ -7,5 +7,11 @@ test_cases:
     2SERIES_INT_MANIFOLD_TGT_P: 5
   response: 612F10562573A0500
 - expected_values:
+    2SERIES_INT_MANIFOLD_TGT_P: 6.46094
+  response: 612F10562573A0676
+- expected_values:
     2SERIES_INT_MANIFOLD_TGT_P: 6.67188
   response: 612F10562573A06AC
+- expected_values:
+    2SERIES_INT_MANIFOLD_TGT_P: 9.98438
+  response: 612F10562573A09FC

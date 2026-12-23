@@ -19,6 +19,9 @@ test_cases:
     2SERIES_BARO: 101.5625
   response: 612F1056242016590
 - expected_values:
+    2SERIES_BARO: 101.56641
+  response: 612F1056242016591
+- expected_values:
     2SERIES_BARO: 101.57031
   response: 612F1056242016592
 - expected_values:

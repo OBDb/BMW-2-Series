@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_OXYGEN_STORAGE_CAP_1_1: 0
   response: 612F1056254330000
+- expected_values:
+    2SERIES_OXYGEN_STORAGE_CAP_1_1: 302.3
+  response: 612F1056254330BCF

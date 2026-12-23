@@ -9,3 +9,18 @@ test_cases:
 - expected_values:
     2SERIES_BATTERY_V: 12.84
   response: 612F10562586A0282
+- expected_values:
+    2SERIES_BATTERY_V: 12.94
+  response: 612F10562586A0287
+- expected_values:
+    2SERIES_BATTERY_V: 13.22
+  response: 612F10562586A0295
+- expected_values:
+    2SERIES_BATTERY_V: 13.58
+  response: 612F10562586A02A7
+- expected_values:
+    2SERIES_BATTERY_V: 14.14
+  response: 612F10562586A02C3
+- expected_values:
+    2SERIES_BATTERY_V: 14.16
+  response: 612F10562586A02C4

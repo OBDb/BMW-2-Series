@@ -12,3 +12,15 @@ test_cases:
 - expected_values:
     2SERIES_TGT_WHL_TQ_ACCEL: 27
   response: 612F10562553B001B
+- expected_values:
+    2SERIES_TGT_WHL_TQ_ACCEL: 37
+  response: 612F10562553B0025
+- expected_values:
+    2SERIES_TGT_WHL_TQ_ACCEL: 53
+  response: 612F10562553B0035
+- expected_values:
+    2SERIES_TGT_WHL_TQ_ACCEL: 322
+  response: 612F10562553B0142
+- expected_values:
+    2SERIES_TGT_WHL_TQ_ACCEL: 810
+  response: 612F10562553B032A

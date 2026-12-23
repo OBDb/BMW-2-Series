@@ -4,11 +4,20 @@ test_cases:
     2SERIES_ACCEPTED_GEN_TQ: 13.9
   response: 612F105624617008B
 - expected_values:
+    2SERIES_ACCEPTED_GEN_TQ: 45.1
+  response: 612F10562461701C3
+- expected_values:
+    2SERIES_ACCEPTED_GEN_TQ: 49.4
+  response: 612F10562461701EE
+- expected_values:
     2SERIES_ACCEPTED_GEN_TQ: 59
   response: 612F105624617024E
 - expected_values:
     2SERIES_ACCEPTED_GEN_TQ: 100.9
   response: 612F10562461703F1
+- expected_values:
+    2SERIES_ACCEPTED_GEN_TQ: 104.1
+  response: 612F1056246170411
 - expected_values:
     2SERIES_ACCEPTED_GEN_TQ: 107.4
   response: 612F1056246170432
@@ -18,3 +27,6 @@ test_cases:
 - expected_values:
     2SERIES_ACCEPTED_GEN_TQ: 110.6
   response: 612F1056246170452
+- expected_values:
+    2SERIES_ACCEPTED_GEN_TQ: 123.5
+  response: 612F10562461704D3

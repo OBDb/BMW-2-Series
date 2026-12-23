@@ -12,3 +12,15 @@ test_cases:
 - expected_values:
     2SERIES_T_BELOW_80_DEGREES: 16.15295
   response: 612F105624AF0295A
+- expected_values:
+    2SERIES_T_BELOW_80_DEGREES: 16.15601
+  response: 612F105624AF0295C
+- expected_values:
+    2SERIES_T_BELOW_80_DEGREES: 16.15906
+  response: 612F105624AF0295E
+- expected_values:
+    2SERIES_T_BELOW_80_DEGREES: 16.16211
+  response: 612F105624AF02960
+- expected_values:
+    2SERIES_T_BELOW_80_DEGREES: 16.16669
+  response: 612F105624AF02963

@@ -1,20 +1,11 @@
 command_id: 6F1.612.224408|e=12,fc=1,f=2019-
 test_cases:
 - expected_values:
-    2SERIES_EOT_DME_K: 104.35
-  response: 612F1056244080EBF
+    2SERIES_EOT_DME_K: 56.55
+  response: 612F1056244080CE1
 - expected_values:
-    2SERIES_EOT_DME_K: 105.05
-  response: 612F1056244080EC6
+    2SERIES_EOT_DME_K: 85.05
+  response: 612F1056244080DFE
 - expected_values:
-    2SERIES_EOT_DME_K: 105.45
-  response: 612F1056244080ECA
-- expected_values:
-    2SERIES_EOT_DME_K: 106.05
-  response: 612F1056244080ED0
-- expected_values:
-    2SERIES_EOT_DME_K: 106.35
-  response: 612F1056244080ED3
-- expected_values:
-    2SERIES_EOT_DME_K: 106.75
-  response: 612F1056244080ED7
+    2SERIES_EOT_DME_K: 85.45
+  response: 612F1056244080E02

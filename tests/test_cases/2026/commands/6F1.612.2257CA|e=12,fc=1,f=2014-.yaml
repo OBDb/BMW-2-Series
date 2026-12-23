@@ -1,14 +1,29 @@
 command_id: 6F1.612.2257CA|e=12,fc=1,f=2014-
 test_cases:
 - expected_values:
+    2SERIES_INT_MANIFOLD_P_P: 91.82031
+  response: 612F1056257CA5BD2
+- expected_values:
+    2SERIES_INT_MANIFOLD_P_P: 94.19531
+  response: 612F1056257CA5E32
+- expected_values:
     2SERIES_INT_MANIFOLD_P_P: 94.39844
   response: 612F1056257CA5E66
 - expected_values:
     2SERIES_INT_MANIFOLD_P_P: 94.84375
   response: 612F1056257CA5ED8
 - expected_values:
+    2SERIES_INT_MANIFOLD_P_P: 94.92188
+  response: 612F1056257CA5EEC
+- expected_values:
+    2SERIES_INT_MANIFOLD_P_P: 95.10156
+  response: 612F1056257CA5F1A
+- expected_values:
     2SERIES_INT_MANIFOLD_P_P: 95.32031
   response: 612F1056257CA5F52
+- expected_values:
+    2SERIES_INT_MANIFOLD_P_P: 95.80469
+  response: 612F1056257CA5FCE
 - expected_values:
     2SERIES_INT_MANIFOLD_P_P: 96.55469
   response: 612F1056257CA608E

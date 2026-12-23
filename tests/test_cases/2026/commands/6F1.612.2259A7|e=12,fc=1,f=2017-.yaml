@@ -15,3 +15,18 @@ test_cases:
 - expected_values:
     2SERIES_TERMINAL_V: 12.733
   response: 612F1056259A731BD
+- expected_values:
+    2SERIES_TERMINAL_V: 13.503
+  response: 612F1056259A734BF
+- expected_values:
+    2SERIES_TERMINAL_V: 13.993
+  response: 612F1056259A736A9
+- expected_values:
+    2SERIES_TERMINAL_V: 14.004
+  response: 612F1056259A736B4
+- expected_values:
+    2SERIES_TERMINAL_V: 14.276
+  response: 612F1056259A737C4
+- expected_values:
+    2SERIES_TERMINAL_V: 14.716
+  response: 612F1056259A7397C

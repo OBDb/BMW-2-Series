@@ -15,3 +15,18 @@ test_cases:
 - expected_values:
     2SERIES_MACHINE_TGT_V: 12.898
   response: 612F1056258983262
+- expected_values:
+    2SERIES_MACHINE_TGT_V: 13.7
+  response: 612F1056258983584
+- expected_values:
+    2SERIES_MACHINE_TGT_V: 14.231
+  response: 612F1056258983797
+- expected_values:
+    2SERIES_MACHINE_TGT_V: 14.374
+  response: 612F1056258983826
+- expected_values:
+    2SERIES_MACHINE_TGT_V: 14.425
+  response: 612F1056258983859
+- expected_values:
+    2SERIES_MACHINE_TGT_V: 15.185
+  response: 612F1056258983B51

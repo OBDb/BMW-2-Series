@@ -10,8 +10,17 @@ test_cases:
     2SERIES_TGT_IGN_ANG_TQ: 6
   response: 612F1046259FD08
 - expected_values:
+    2SERIES_TGT_IGN_ANG_TQ: 9
+  response: 612F1046259FD0C
+- expected_values:
+    2SERIES_TGT_IGN_ANG_TQ: 17.25
+  response: 612F1046259FD17
+- expected_values:
     2SERIES_TGT_IGN_ANG_TQ: -15.75
   response: 612F1046259FDEB
 - expected_values:
     2SERIES_TGT_IGN_ANG_TQ: -13.5
   response: 612F1046259FDEE
+- expected_values:
+    2SERIES_TGT_IGN_ANG_TQ: -7.5
+  response: 612F1046259FDF6

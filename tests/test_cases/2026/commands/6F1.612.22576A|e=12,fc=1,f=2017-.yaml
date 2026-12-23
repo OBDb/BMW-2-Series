@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_RAW_POS_HI_MECH_STOP: 21.52734
   response: 612F10562576A561C
+- expected_values:
+    2SERIES_RAW_POS_HI_MECH_STOP: 21.53125
+  response: 612F10562576A5620

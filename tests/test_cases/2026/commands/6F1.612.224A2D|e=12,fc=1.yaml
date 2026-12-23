@@ -1,23 +1,11 @@
 command_id: 6F1.612.224A2D|e=12,fc=1
 test_cases:
 - expected_values:
-    2SERIES_MAP: 94.77344
-  response: 612F105624A2D2F63
+    2SERIES_MAP: 93.95312
+  response: 612F105624A2D2EFA
 - expected_values:
-    2SERIES_MAP: 94.82031
-  response: 612F105624A2D2F69
+    2SERIES_MAP: 96.5625
+  response: 612F105624A2D3048
 - expected_values:
-    2SERIES_MAP: 94.96094
-  response: 612F105624A2D2F7B
-- expected_values:
-    2SERIES_MAP: 94.96875
-  response: 612F105624A2D2F7C
-- expected_values:
-    2SERIES_MAP: 95.03125
-  response: 612F105624A2D2F84
-- expected_values:
-    2SERIES_MAP: 96.875
-  response: 612F105624A2D3070
-- expected_values:
-    2SERIES_MAP: 101.375
-  response: 612F105624A2D32B0
+    2SERIES_MAP: 107.29688
+  response: 612F105624A2D35A6

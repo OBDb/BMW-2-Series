@@ -4,11 +4,26 @@ test_cases:
     2SERIES_AIR_MASS_FLOW_AIR: 0
   response: 612F1056257AD0000
 - expected_values:
+    2SERIES_AIR_MASS_FLOW_AIR: 2.96875
+  response: 612F1056257AD005F
+- expected_values:
+    2SERIES_AIR_MASS_FLOW_AIR: 3.375
+  response: 612F1056257AD006C
+- expected_values:
     2SERIES_AIR_MASS_FLOW_AIR: 3.5
   response: 612F1056257AD0070
 - expected_values:
     2SERIES_AIR_MASS_FLOW_AIR: 3.75
   response: 612F1056257AD0078
 - expected_values:
+    2SERIES_AIR_MASS_FLOW_AIR: 4.15625
+  response: 612F1056257AD0085
+- expected_values:
+    2SERIES_AIR_MASS_FLOW_AIR: 4.40625
+  response: 612F1056257AD008D
+- expected_values:
     2SERIES_AIR_MASS_FLOW_AIR: 8.6875
   response: 612F1056257AD0116
+- expected_values:
+    2SERIES_AIR_MASS_FLOW_AIR: 13.78125
+  response: 612F1056257AD01B9

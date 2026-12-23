@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     2SERIES_FACTOR_LAMBDA_CTRL_1: 1.00858
   response: 612F1056258078118
+- expected_values:
+    2SERIES_FACTOR_LAMBDA_CTRL_1: 1.02145
+  response: 612F10562580782BE

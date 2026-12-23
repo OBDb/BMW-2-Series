@@ -4,6 +4,9 @@ test_cases:
     2SERIES_EGT_BEHIND_CAT: 134.45
   response: 612F1056258960FEC
 - expected_values:
+    2SERIES_EGT_BEHIND_CAT: 299.05
+  response: 612F105625896165A
+- expected_values:
     2SERIES_EGT_BEHIND_CAT: 301.55
   response: 612F1056258961673
 - expected_values:
@@ -15,3 +18,15 @@ test_cases:
 - expected_values:
     2SERIES_EGT_BEHIND_CAT: 390.65
   response: 612F10562589619EE
+- expected_values:
+    2SERIES_EGT_BEHIND_CAT: 440.75
+  response: 612F1056258961BE3
+- expected_values:
+    2SERIES_EGT_BEHIND_CAT: 447.65
+  response: 612F1056258961C28
+- expected_values:
+    2SERIES_EGT_BEHIND_CAT: 470.15
+  response: 612F1056258961D09
+- expected_values:
+    2SERIES_EGT_BEHIND_CAT: 473.45
+  response: 612F1056258961D2A

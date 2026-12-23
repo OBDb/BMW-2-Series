@@ -10,5 +10,20 @@ test_cases:
     2SERIES_BOOST_P_RAW: 101.53125
   response: 612F1056258DD32C4
 - expected_values:
+    2SERIES_BOOST_P_RAW: 101.64844
+  response: 612F1056258DD32D3
+- expected_values:
     2SERIES_BOOST_P_RAW: 101.65625
   response: 612F1056258DD32D4
+- expected_values:
+    2SERIES_BOOST_P_RAW: 101.73438
+  response: 612F1056258DD32DE
+- expected_values:
+    2SERIES_BOOST_P_RAW: 103.125
+  response: 612F1056258DD3390
+- expected_values:
+    2SERIES_BOOST_P_RAW: 103.77344
+  response: 612F1056258DD33E3
+- expected_values:
+    2SERIES_BOOST_P_RAW: 122.08594
+  response: 612F1056258DD3D0B

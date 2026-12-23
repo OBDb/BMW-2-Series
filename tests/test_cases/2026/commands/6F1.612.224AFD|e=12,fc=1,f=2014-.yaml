@@ -18,3 +18,12 @@ test_cases:
 - expected_values:
     2SERIES_AAT_30_DEGREES_39: 64.32953
   response: 612F105624AFDA4AF
+- expected_values:
+    2SERIES_AAT_30_DEGREES_39: 64.33258
+  response: 612F105624AFDA4B1
+- expected_values:
+    2SERIES_AAT_30_DEGREES_39: 64.33411
+  response: 612F105624AFDA4B2
+- expected_values:
+    2SERIES_AAT_30_DEGREES_39: 64.34021
+  response: 612F105624AFDA4B6

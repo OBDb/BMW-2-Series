@@ -7,8 +7,23 @@ test_cases:
     2SERIES_LOAD_2: 15.29412
   response: 612F104624A4B27
 - expected_values:
+    2SERIES_LOAD_2: 15.68627
+  response: 612F104624A4B28
+- expected_values:
     2SERIES_LOAD_2: 16.07843
   response: 612F104624A4B29
 - expected_values:
+    2SERIES_LOAD_2: 20.78431
+  response: 612F104624A4B35
+- expected_values:
+    2SERIES_LOAD_2: 26.27451
+  response: 612F104624A4B43
+- expected_values:
+    2SERIES_LOAD_2: 28.23529
+  response: 612F104624A4B48
+- expected_values:
     2SERIES_LOAD_2: 33.72549
   response: 612F104624A4B56
+- expected_values:
+    2SERIES_LOAD_2: 36.86275
+  response: 612F104624A4B5E

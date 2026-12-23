@@ -4,17 +4,8 @@ test_cases:
     2SERIES_INT_VLV_LIFT_TGT: 0
   response: 612F1056246030000
 - expected_values:
-    2SERIES_INT_VLV_LIFT_TGT: 0.613
-  response: 612F1056246030265
+    2SERIES_INT_VLV_LIFT_TGT: 6.61
+  response: 612F10562460319D2
 - expected_values:
-    2SERIES_INT_VLV_LIFT_TGT: 0.619
-  response: 612F105624603026B
-- expected_values:
-    2SERIES_INT_VLV_LIFT_TGT: 0.637
-  response: 612F105624603027D
-- expected_values:
-    2SERIES_INT_VLV_LIFT_TGT: 0.666
-  response: 612F105624603029A
-- expected_values:
-    2SERIES_INT_VLV_LIFT_TGT: 1.661
-  response: 612F105624603067D
+    2SERIES_INT_VLV_LIFT_TGT: 8.557
+  response: 612F105624603216D

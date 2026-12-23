@@ -4,6 +4,18 @@ test_cases:
     2SERIES_AAT_20_DEGREES_29: 0
   response: 612F105624AFC0000
 - expected_values:
+    2SERIES_AAT_20_DEGREES_29: 33.95691
+  response: 612F105624AFC56EE
+- expected_values:
+    2SERIES_AAT_20_DEGREES_29: 33.96301
+  response: 612F105624AFC56F2
+- expected_values:
+    2SERIES_AAT_20_DEGREES_29: 33.96454
+  response: 612F105624AFC56F3
+- expected_values:
+    2SERIES_AAT_20_DEGREES_29: 33.96606
+  response: 612F105624AFC56F4
+- expected_values:
     2SERIES_AAT_20_DEGREES_29: 33.96759
   response: 612F105624AFC56F5
 - expected_values:

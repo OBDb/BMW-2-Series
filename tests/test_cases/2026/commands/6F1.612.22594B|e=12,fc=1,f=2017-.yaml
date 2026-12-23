@@ -4,6 +4,21 @@ test_cases:
     2SERIES_FUEL_PMP_CTRL_DUTY: 2
   response: 612F10562594B00C8
 - expected_values:
+    2SERIES_FUEL_PMP_CTRL_DUTY: 32.06
+  response: 612F10562594B0C86
+- expected_values:
+    2SERIES_FUEL_PMP_CTRL_DUTY: 32.49
+  response: 612F10562594B0CB1
+- expected_values:
+    2SERIES_FUEL_PMP_CTRL_DUTY: 34.19
+  response: 612F10562594B0D5B
+- expected_values:
+    2SERIES_FUEL_PMP_CTRL_DUTY: 35.71
+  response: 612F10562594B0DF3
+- expected_values:
+    2SERIES_FUEL_PMP_CTRL_DUTY: 40.76
+  response: 612F10562594B0FEC
+- expected_values:
     2SERIES_FUEL_PMP_CTRL_DUTY: 48.35
   response: 612F10562594B12E3
 - expected_values:

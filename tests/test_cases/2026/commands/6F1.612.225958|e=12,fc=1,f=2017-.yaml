@@ -1,6 +1,21 @@
 command_id: 6F1.612.225958|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
+    2SERIES_COMPONENT_T_RAW: 88.16
+  response: 612F1056259580E1D
+- expected_values:
+    2SERIES_COMPONENT_T_RAW: 93.36
+  response: 612F1056259580E51
+- expected_values:
+    2SERIES_COMPONENT_T_RAW: 96.66
+  response: 612F1056259580E72
+- expected_values:
+    2SERIES_COMPONENT_T_RAW: 96.96
+  response: 612F1056259580E75
+- expected_values:
+    2SERIES_COMPONENT_T_RAW: 110.06
+  response: 612F1056259580EF8
+- expected_values:
     2SERIES_COMPONENT_T_RAW: 117.96
   response: 612F1056259580F47
 - expected_values:

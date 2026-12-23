@@ -6,3 +6,15 @@ test_cases:
 - expected_values:
     2SERIES_SUP_V: 13
   response: 612F1056256080082
+- expected_values:
+    2SERIES_SUP_V: 13.4
+  response: 612F1056256080086
+- expected_values:
+    2SERIES_SUP_V: 14.2
+  response: 612F105625608008E
+- expected_values:
+    2SERIES_SUP_V: 14.5
+  response: 612F1056256080091
+- expected_values:
+    2SERIES_SUP_V: 15.1
+  response: 612F1056256080097

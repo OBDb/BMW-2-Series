@@ -10,5 +10,17 @@ test_cases:
     2SERIES_COORDINATED_TGT_TQ: 27
   response: 612F105625531001B
 - expected_values:
+    2SERIES_COORDINATED_TGT_TQ: 35
+  response: 612F1056255310023
+- expected_values:
+    2SERIES_COORDINATED_TGT_TQ: 205
+  response: 612F10562553100CD
+- expected_values:
+    2SERIES_COORDINATED_TGT_TQ: 1194
+  response: 612F10562553104AA
+- expected_values:
+    2SERIES_COORDINATED_TGT_TQ: -50
+  response: 612F105625531FFCE
+- expected_values:
     2SERIES_COORDINATED_TGT_TQ: -7
   response: 612F105625531FFF9

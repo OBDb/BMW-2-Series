@@ -4,5 +4,8 @@ test_cases:
     2SERIES_IAT_START: 57
   response: 612F10462583A8C
 - expected_values:
+    2SERIES_IAT_START: 58.5
+  response: 612F10462583A8E
+- expected_values:
     2SERIES_IAT_START: 66
   response: 612F10462583A98

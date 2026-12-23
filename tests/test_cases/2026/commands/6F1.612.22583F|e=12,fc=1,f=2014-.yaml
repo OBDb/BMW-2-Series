@@ -10,5 +10,17 @@ test_cases:
     2SERIES_THROTTLE_VLV_ANG_TGT_ON: 3.52941
   response: 612F10462583F09
 - expected_values:
+    2SERIES_THROTTLE_VLV_ANG_TGT_ON: 3.92157
+  response: 612F10462583F0A
+- expected_values:
+    2SERIES_THROTTLE_VLV_ANG_TGT_ON: 5.4902
+  response: 612F10462583F0E
+- expected_values:
     2SERIES_THROTTLE_VLV_ANG_TGT_ON: 9.41176
   response: 612F10462583F18
+- expected_values:
+    2SERIES_THROTTLE_VLV_ANG_TGT_ON: 10.98039
+  response: 612F10462583F1C
+- expected_values:
+    2SERIES_THROTTLE_VLV_ANG_TGT_ON: 18.43137
+  response: 612F10462583F2F

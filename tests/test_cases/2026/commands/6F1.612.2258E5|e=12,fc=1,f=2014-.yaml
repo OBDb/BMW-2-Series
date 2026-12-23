@@ -1,8 +1,17 @@
 command_id: 6F1.612.2258E5|e=12,fc=1,f=2014-
 test_cases:
 - expected_values:
+    2SERIES_FILTERED_SPARK_1: 0.846
+  response: 612F1056258E5034E
+- expected_values:
+    2SERIES_FILTERED_SPARK_1: 1.696
+  response: 612F1056258E506A0
+- expected_values:
     2SERIES_FILTERED_SPARK_1: 2.442
   response: 612F1056258E5098A
+- expected_values:
+    2SERIES_FILTERED_SPARK_1: 2.483
+  response: 612F1056258E509B3
 - expected_values:
     2SERIES_FILTERED_SPARK_1: 2.51
   response: 612F1056258E509CE
@@ -10,8 +19,14 @@ test_cases:
     2SERIES_FILTERED_SPARK_1: 2.522
   response: 612F1056258E509DA
 - expected_values:
+    2SERIES_FILTERED_SPARK_1: 2.658
+  response: 612F1056258E50A62
+- expected_values:
     2SERIES_FILTERED_SPARK_1: 2.7
   response: 612F1056258E50A8C
+- expected_values:
+    2SERIES_FILTERED_SPARK_1: 2.953
+  response: 612F1056258E50B89
 - expected_values:
     2SERIES_FILTERED_SPARK_1: 3.112
   response: 612F1056258E50C28

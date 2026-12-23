@@ -4,20 +4,8 @@ test_cases:
     2SERIES_IGN_TIMING_2: 5.1
   response: 612F105624A4A0033
 - expected_values:
-    2SERIES_IGN_TIMING_2: 5.4
-  response: 612F105624A4A0036
-- expected_values:
-    2SERIES_IGN_TIMING_2: 6
-  response: 612F105624A4A003C
-- expected_values:
-    2SERIES_IGN_TIMING_2: 6.1
-  response: 612F105624A4A003D
-- expected_values:
-    2SERIES_IGN_TIMING_2: -21.2
-  response: 612F105624A4AFF2C
-- expected_values:
-    2SERIES_IGN_TIMING_2: -14
-  response: 612F105624A4AFF74
+    2SERIES_IGN_TIMING_2: -21.5
+  response: 612F105624A4AFF29
 - expected_values:
     2SERIES_IGN_TIMING_2: -0.1
   response: 612F105624A4AFFFF

@@ -15,3 +15,18 @@ test_cases:
 - expected_values:
     2SERIES_BOOST_P_SENS_AVG: 163.3
   response: 612F1056257C13308
+- expected_values:
+    2SERIES_BOOST_P_SENS_AVG: 163.35
+  response: 612F1056257C1330C
+- expected_values:
+    2SERIES_BOOST_P_SENS_AVG: 163.425
+  response: 612F1056257C13312
+- expected_values:
+    2SERIES_BOOST_P_SENS_AVG: 164.4875
+  response: 612F1056257C13367
+- expected_values:
+    2SERIES_BOOST_P_SENS_AVG: 165.1125
+  response: 612F1056257C13399
+- expected_values:
+    2SERIES_BOOST_P_SENS_AVG: 166.025
+  response: 612F1056257C133E2

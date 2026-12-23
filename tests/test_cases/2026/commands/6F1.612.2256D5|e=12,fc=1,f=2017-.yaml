@@ -12,3 +12,18 @@ test_cases:
 - expected_values:
     2SERIES_V_BEHIND_INJ_IGN: 12.717
   response: 612F1056256D531AD
+- expected_values:
+    2SERIES_V_BEHIND_INJ_IGN: 13.048
+  response: 612F1056256D532F8
+- expected_values:
+    2SERIES_V_BEHIND_INJ_IGN: 13.158
+  response: 612F1056256D53366
+- expected_values:
+    2SERIES_V_BEHIND_INJ_IGN: 14.014
+  response: 612F1056256D536BE
+- expected_values:
+    2SERIES_V_BEHIND_INJ_IGN: 14.18
+  response: 612F1056256D53764
+- expected_values:
+    2SERIES_V_BEHIND_INJ_IGN: 14.979
+  response: 612F1056256D53A83

@@ -4,6 +4,9 @@ test_cases:
     2SERIES_CAT_T: 112.75
   response: 612F10562582F0F13
 - expected_values:
+    2SERIES_CAT_T: 259.95
+  response: 612F10562582F14D3
+- expected_values:
     2SERIES_CAT_T: 296.05
   response: 612F10562582F163C
 - expected_values:
@@ -15,3 +18,15 @@ test_cases:
 - expected_values:
     2SERIES_CAT_T: 389.65
   response: 612F10562582F19E4
+- expected_values:
+    2SERIES_CAT_T: 444.65
+  response: 612F10562582F1C0A
+- expected_values:
+    2SERIES_CAT_T: 448.55
+  response: 612F10562582F1C31
+- expected_values:
+    2SERIES_CAT_T: 470.45
+  response: 612F10562582F1D0C
+- expected_values:
+    2SERIES_CAT_T: 472.95
+  response: 612F10562582F1D25

@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     2SERIES_INTERVAL_CNT: 595
   response: 612F1056258DC0253
+- expected_values:
+    2SERIES_INTERVAL_CNT: 825
+  response: 612F1056258DC0339

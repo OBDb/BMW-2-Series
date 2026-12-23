@@ -1,6 +1,15 @@
 command_id: 6F1.612.225514|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
+    2SERIES_AAT_PHYSICAL_RAW: 26.96
+  response: 612F1056255140BB9
+- expected_values:
+    2SERIES_AAT_PHYSICAL_RAW: 28.46
+  response: 612F1056255140BC8
+- expected_values:
+    2SERIES_AAT_PHYSICAL_RAW: 29.46
+  response: 612F1056255140BD2
+- expected_values:
     2SERIES_AAT_PHYSICAL_RAW: 36.96
   response: 612F1056255140C1D
 - expected_values:

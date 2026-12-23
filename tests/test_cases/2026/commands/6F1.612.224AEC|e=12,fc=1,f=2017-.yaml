@@ -4,6 +4,18 @@ test_cases:
     2SERIES_ENG_T_98_112_DEGREES: 0
   response: 612F105624AEC0000
 - expected_values:
+    2SERIES_ENG_T_98_112_DEGREES: 84.77478
+  response: 612F105624AECD906
+- expected_values:
+    2SERIES_ENG_T_98_112_DEGREES: 84.77936
+  response: 612F105624AECD909
+- expected_values:
+    2SERIES_ENG_T_98_112_DEGREES: 84.78088
+  response: 612F105624AECD90A
+- expected_values:
+    2SERIES_ENG_T_98_112_DEGREES: 84.78394
+  response: 612F105624AECD90C
+- expected_values:
     2SERIES_ENG_T_98_112_DEGREES: 84.78851
   response: 612F105624AECD90F
 - expected_values:

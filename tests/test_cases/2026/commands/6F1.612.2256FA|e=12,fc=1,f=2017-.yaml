@@ -4,8 +4,20 @@ test_cases:
     2SERIES_MAX_PERMISSIBLE_VEH: 1.629
   response: 612F1056256FA065D
 - expected_values:
+    2SERIES_MAX_PERMISSIBLE_VEH: 2.122
+  response: 612F1056256FA084A
+- expected_values:
+    2SERIES_MAX_PERMISSIBLE_VEH: 2.269
+  response: 612F1056256FA08DD
+- expected_values:
+    2SERIES_MAX_PERMISSIBLE_VEH: 2.776
+  response: 612F1056256FA0AD8
+- expected_values:
     2SERIES_MAX_PERMISSIBLE_VEH: 3.385
   response: 612F1056256FA0D39
 - expected_values:
     2SERIES_MAX_PERMISSIBLE_VEH: 3.397
   response: 612F1056256FA0D45
+- expected_values:
+    2SERIES_MAX_PERMISSIBLE_VEH: 4.595
+  response: 612F1056256FA11F3

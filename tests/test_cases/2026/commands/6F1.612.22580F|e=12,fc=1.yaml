@@ -1,14 +1,8 @@
 command_id: 6F1.612.22580F|e=12,fc=1
 test_cases:
 - expected_values:
-    2SERIES_IAT_DME: 54
-  response: 612F10462580F88
+    2SERIES_IAT_DME: 41.25
+  response: 612F10462580F77
 - expected_values:
-    2SERIES_IAT_DME: 54.75
-  response: 612F10462580F89
-- expected_values:
-    2SERIES_IAT_DME: 55.5
-  response: 612F10462580F8A
-- expected_values:
-    2SERIES_IAT_DME: 56.25
-  response: 612F10462580F8B
+    2SERIES_IAT_DME: 59.25
+  response: 612F10462580F8F

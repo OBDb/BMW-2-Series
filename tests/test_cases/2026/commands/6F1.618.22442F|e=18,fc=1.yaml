@@ -4,5 +4,11 @@ test_cases:
     2SERIES_ENG_TQ_6F1: 65510
   response: 618F10562442FFFE6
 - expected_values:
+    2SERIES_ENG_TQ_6F1: 65532
+  response: 618F10562442FFFFC
+- expected_values:
+    2SERIES_ENG_TQ_6F1: 65533
+  response: 618F10562442FFFFD
+- expected_values:
     2SERIES_ENG_TQ_6F1: 65535
   response: 618F10562442FFFFF

@@ -4,8 +4,23 @@ test_cases:
     2SERIES_DUTY_LAMBDA_PROBE: 0
   response: 612F1056258270000
 - expected_values:
+    2SERIES_DUTY_LAMBDA_PROBE: 21.77734
+  response: 612F1056258271BE0
+- expected_values:
+    2SERIES_DUTY_LAMBDA_PROBE: 22.90344
+  response: 612F1056258271D51
+- expected_values:
+    2SERIES_DUTY_LAMBDA_PROBE: 24.07227
+  response: 612F1056258271ED0
+- expected_values:
+    2SERIES_DUTY_LAMBDA_PROBE: 27.40479
+  response: 612F1056258272314
+- expected_values:
     2SERIES_DUTY_LAMBDA_PROBE: 28.79028
   response: 612F10562582724DA
+- expected_values:
+    2SERIES_DUTY_LAMBDA_PROBE: 28.91846
+  response: 612F1056258272504
 - expected_values:
     2SERIES_DUTY_LAMBDA_PROBE: 28.95813
   response: 612F1056258272511

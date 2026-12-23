@@ -9,3 +9,15 @@ test_cases:
 - expected_values:
     2SERIES_BASIC_ELECTRICAL_V: 12.8
   response: 612F10562562C3200
+- expected_values:
+    2SERIES_BASIC_ELECTRICAL_V: 13.3
+  response: 612F10562562C33F4
+- expected_values:
+    2SERIES_BASIC_ELECTRICAL_V: 14.1
+  response: 612F10562562C3714
+- expected_values:
+    2SERIES_BASIC_ELECTRICAL_V: 14.9
+  response: 612F10562562C3A34
+- expected_values:
+    2SERIES_BASIC_ELECTRICAL_V: 15.1
+  response: 612F10562562C3AFC

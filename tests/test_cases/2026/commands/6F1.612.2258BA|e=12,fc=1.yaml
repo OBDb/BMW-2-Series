@@ -10,8 +10,20 @@ test_cases:
     2SERIES_CRANK_TQ: 41.4
   response: 612F1056258BA019E
 - expected_values:
+    2SERIES_CRANK_TQ: 49.7
+  response: 612F1056258BA01F1
+- expected_values:
     2SERIES_CRANK_TQ: 50.6
   response: 612F1056258BA01FA
 - expected_values:
+    2SERIES_CRANK_TQ: 50.8
+  response: 612F1056258BA01FC
+- expected_values:
+    2SERIES_CRANK_TQ: 60.1
+  response: 612F1056258BA0259
+- expected_values:
     2SERIES_CRANK_TQ: 81.8
   response: 612F1056258BA0332
+- expected_values:
+    2SERIES_CRANK_TQ: 135.8
+  response: 612F1056258BA054E

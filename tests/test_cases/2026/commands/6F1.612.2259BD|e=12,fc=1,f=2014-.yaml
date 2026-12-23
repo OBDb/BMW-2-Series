@@ -5,3 +5,8 @@ test_cases:
   response: |-
     612F110076259BD0000
     612F1210000FFFFFFFF
+- expected_values:
+    2SERIES_AVG_CAM_ROT_ANG: -0.61523
+  response: |-
+    612F110076259BDFFFF
+    612F121FFE4FFFFFFFF

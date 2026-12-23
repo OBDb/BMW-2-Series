@@ -7,5 +7,14 @@ test_cases:
     2SERIES_DES_TRANS_INPUT_TQ: 0.6
   response: 612F1056257000006
 - expected_values:
+    2SERIES_DES_TRANS_INPUT_TQ: 0.7
+  response: 612F1056257000007
+- expected_values:
     2SERIES_DES_TRANS_INPUT_TQ: 0.9
   response: 612F1056257000009
+- expected_values:
+    2SERIES_DES_TRANS_INPUT_TQ: 1
+  response: 612F105625700000A
+- expected_values:
+    2SERIES_DES_TRANS_INPUT_TQ: -34.2
+  response: 612F105625700FEAA

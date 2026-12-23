@@ -4,8 +4,20 @@ test_cases:
     2SERIES_NORM_HEATING_OUTPUT: 0
   response: 612F10462582900
 - expected_values:
+    2SERIES_NORM_HEATING_OUTPUT: 0.93
+  response: 612F1046258295D
+- expected_values:
+    2SERIES_NORM_HEATING_OUTPUT: 0.95
+  response: 612F1046258295F
+- expected_values:
     2SERIES_NORM_HEATING_OUTPUT: 0.97
   response: 612F10462582961
+- expected_values:
+    2SERIES_NORM_HEATING_OUTPUT: 0.98
+  response: 612F10462582962
+- expected_values:
+    2SERIES_NORM_HEATING_OUTPUT: 0.99
+  response: 612F10462582963
 - expected_values:
     2SERIES_NORM_HEATING_OUTPUT: 1
   response: 612F10462582964

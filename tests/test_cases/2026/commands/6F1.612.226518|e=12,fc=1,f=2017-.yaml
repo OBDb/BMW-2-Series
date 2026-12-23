@@ -4,6 +4,15 @@ test_cases:
     2SERIES_ELEC_FAN_TGT: 0
   response: 612F1056265180000
 - expected_values:
+    2SERIES_ELEC_FAN_TGT: 35.15
+  response: 612F1056265180DBB
+- expected_values:
+    2SERIES_ELEC_FAN_TGT: 42.18
+  response: 612F105626518107A
+- expected_values:
+    2SERIES_ELEC_FAN_TGT: 52.34
+  response: 612F1056265181472
+- expected_values:
     2SERIES_ELEC_FAN_TGT: 54.68
   response: 612F105626518155C
 - expected_values:

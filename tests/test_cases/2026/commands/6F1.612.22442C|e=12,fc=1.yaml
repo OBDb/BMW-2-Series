@@ -4,6 +4,21 @@ test_cases:
     2SERIES_OIL_LEVEL: 0
   response: 612F10462442C00
 - expected_values:
+    2SERIES_OIL_LEVEL: 89
+  response: 612F10462442C59
+- expected_values:
+    2SERIES_OIL_LEVEL: 90
+  response: 612F10462442C5A
+- expected_values:
+    2SERIES_OIL_LEVEL: 91
+  response: 612F10462442C5B
+- expected_values:
+    2SERIES_OIL_LEVEL: 92
+  response: 612F10462442C5C
+- expected_values:
+    2SERIES_OIL_LEVEL: 93
+  response: 612F10462442C5D
+- expected_values:
     2SERIES_OIL_LEVEL: 95
   response: 612F10462442C5F
 - expected_values:

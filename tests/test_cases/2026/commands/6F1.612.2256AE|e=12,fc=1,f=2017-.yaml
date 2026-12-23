@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2SERIES_LITHIUM_ION_STARTER_V: 14.72
   response: 612F1056256AE3980
+- expected_values:
+    2SERIES_LITHIUM_ION_STARTER_V: 14.8
+  response: 612F1056256AE39D0

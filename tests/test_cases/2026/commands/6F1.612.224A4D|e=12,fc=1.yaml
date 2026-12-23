@@ -1,23 +1,14 @@
 command_id: 6F1.612.224A4D|e=12,fc=1
 test_cases:
 - expected_values:
-    2SERIES_IGN_TIMING_4: 5
-  response: 612F105624A4D0032
+    2SERIES_IGN_TIMING_4: 4.2
+  response: 612F105624A4D002A
 - expected_values:
-    2SERIES_IGN_TIMING_4: 5.1
-  response: 612F105624A4D0033
+    2SERIES_IGN_TIMING_4: 26
+  response: 612F105624A4D0104
 - expected_values:
-    2SERIES_IGN_TIMING_4: 5.8
-  response: 612F105624A4D003A
-- expected_values:
-    2SERIES_IGN_TIMING_4: 6.9
-  response: 612F105624A4D0045
-- expected_values:
-    2SERIES_IGN_TIMING_4: -21.2
-  response: 612F105624A4DFF2C
-- expected_values:
-    2SERIES_IGN_TIMING_4: -11
-  response: 612F105624A4DFF92
+    2SERIES_IGN_TIMING_4: -21.3
+  response: 612F105624A4DFF2B
 - expected_values:
     2SERIES_IGN_TIMING_4: -0.1
   response: 612F105624A4DFFFF
