@@ -4,8 +4,8 @@ test_cases:
     2SERIES_VSS: 0
   response: 660F10562D1070000
 - expected_values:
-    2SERIES_VSS: 25.3
-  response: 660F10562D10700FD
+    2SERIES_VSS: 102.3
+  response: 660F10562D10703FF
 - expected_values:
-    2SERIES_VSS: 103.8
-  response: 660F10562D107040E
+    2SERIES_VSS: 103.1
+  response: 660F10562D1070407

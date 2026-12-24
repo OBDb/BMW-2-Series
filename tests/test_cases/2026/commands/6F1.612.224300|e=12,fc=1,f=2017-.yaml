@@ -4,8 +4,8 @@ test_cases:
     2SERIES_ET: 32.05
   response: 612F1056243000BEC
 - expected_values:
-    2SERIES_ET: 84.85
-  response: 612F1056243000DFC
+    2SERIES_ET: 59.45
+  response: 612F1056243000CFE
 - expected_values:
     2SERIES_ET: 86.15
   response: 612F1056243000E09
