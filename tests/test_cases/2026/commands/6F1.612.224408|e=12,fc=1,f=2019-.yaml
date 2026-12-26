@@ -1,11 +1,11 @@
 command_id: 6F1.612.224408|e=12,fc=1,f=2019-
 test_cases:
 - expected_values:
-    2SERIES_EOT_DME_K: 28.05
-  response: 612F1056244080BC4
+    2SERIES_EOT_DME_K: 23.95
+  response: 612F1056244080B9B
 - expected_values:
-    2SERIES_EOT_DME_K: 85.05
-  response: 612F1056244080DFE
+    2SERIES_EOT_DME_K: 85.15
+  response: 612F1056244080DFF
 - expected_values:
     2SERIES_EOT_DME_K: 85.25
   response: 612F1056244080E00
