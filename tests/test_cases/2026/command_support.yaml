@@ -739,3 +739,5 @@ unsupported_commands_by_ecu:
   - 7E0.0143:LOAD_ABS
   - 7E0.0144:EQ_RAT
   - 7E0.015E:FUEL_RATE
+  "7E7":
+  - 7E7.7EF.010C
