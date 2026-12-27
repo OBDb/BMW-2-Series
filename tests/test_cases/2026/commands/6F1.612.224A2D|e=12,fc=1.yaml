@@ -4,6 +4,9 @@ test_cases:
     2SERIES_MAP: 93.95312
   response: 612F105624A2D2EFA
 - expected_values:
+    2SERIES_MAP: 95.98438
+  response: 612F105624A2D2FFE
+- expected_values:
     2SERIES_MAP: 96.5625
   response: 612F105624A2D3048
 - expected_values:
