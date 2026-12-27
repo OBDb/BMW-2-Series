@@ -5,3 +5,8 @@ test_cases:
   response: |-
     618F1100762DA230000
     618F1210958FFFFFFFF
+- expected_values:
+    2SERIES_ODO_LOWRES: 20080
+  response: |-
+    618F1100762DA230000
+    618F12109CEFFFFFFFF

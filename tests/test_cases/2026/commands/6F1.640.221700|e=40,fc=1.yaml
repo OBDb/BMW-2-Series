@@ -10,3 +10,8 @@ test_cases:
   response: |-
     640F110076217000000
     640F1214AC8FFFFFFFF
+- expected_values:
+    2SERIES_ODO_2: 20086
+  response: |-
+    640F110076217000000
+    640F1214E76FFFFFFFF

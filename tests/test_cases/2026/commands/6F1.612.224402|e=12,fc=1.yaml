@@ -16,6 +16,9 @@ test_cases:
     2SERIES_EOT_6F1: 85
   response: 612F10562440200AA
 - expected_values:
+    2SERIES_EOT_6F1: 91
+  response: 612F10562440200B6
+- expected_values:
     2SERIES_EOT_6F1: 101
   response: 612F10562440200CA
 - expected_values:
