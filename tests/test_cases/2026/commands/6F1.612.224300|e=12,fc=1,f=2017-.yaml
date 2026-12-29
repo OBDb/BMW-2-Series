@@ -9,11 +9,11 @@ test_cases:
     2SERIES_ET: 7.15
   response: 612F1056243000AF3
 - expected_values:
+    2SERIES_ET: 59.55
+  response: 612F1056243000CFF
+- expected_values:
     2SERIES_ET: 59.75
   response: 612F1056243000D01
-- expected_values:
-    2SERIES_ET: 85.15
-  response: 612F1056243000DFF
 - expected_values:
     2SERIES_ET: 85.35
   response: 612F1056243000E01
