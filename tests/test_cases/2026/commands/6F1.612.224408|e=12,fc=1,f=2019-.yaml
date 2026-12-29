@@ -6,8 +6,8 @@ test_cases:
     224408
     612F1056244080E97
 - expected_values:
-    2SERIES_EOT_DME_K: 23.95
-  response: 612F1056244080B9B
+    2SERIES_EOT_DME_K: 5.45
+  response: 612F1056244080AE2
 - expected_values:
     2SERIES_EOT_DME_K: 85.15
   response: 612F1056244080DFF
