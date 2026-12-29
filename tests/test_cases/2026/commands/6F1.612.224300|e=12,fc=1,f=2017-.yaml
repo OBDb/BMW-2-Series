@@ -6,8 +6,8 @@ test_cases:
     224300
     612F1056243000E99
 - expected_values:
-    2SERIES_ET: 31.55
-  response: 612F1056243000BE7
+    2SERIES_ET: 7.15
+  response: 612F1056243000AF3
 - expected_values:
     2SERIES_ET: 59.75
   response: 612F1056243000D01
